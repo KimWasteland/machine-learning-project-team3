@@ -16,15 +16,14 @@
 | **`chore`** | 설정 파일, 패키지 설치 (`requirements.txt`) | `chore: seaborn 패키지 추가` |
 
 ### 2. 브랜치 전략 (Branch Strategy)
-* **`main`**: 최종 완성본 및 제출용 (직접 Push 금지 🚫)
-* **`dev`**: 개발 통합 브랜치
+* **`main`**: 개발 통합 브랜치 및 최종 제출 (직접 Push 금지 🚫)
 * **`feature/작업명`**: 기능/분석 단위별 개인 작업 브랜치 (예: `feature/eda`, `feature/modeling`)
 
 ### 3. 작업 흐름 (Workflow)
 ```bash
-# 1. dev 최신 코드 동기화
-git checkout dev
-git pull origin dev
+# 1. main 최신 코드 동기화
+git checkout main
+git pull origin main
 
 # 2. 개인 작업 브랜치 생성 및 이동
 git checkout -b feature/분석내용
@@ -34,7 +33,7 @@ git add .
 git commit -m "feat: 분석 로직 추가"
 git push origin feature/분석내용
 
-# 4. GitHub에서 dev 브랜치로 PR(Pull Request) 생성 -> 팀원 확인 후 Merge
+# 4. GitHub에서 main 브랜치로 PR(Pull Request) 생성 -> 팀원 확인 후 Merge
 ```
 
 
