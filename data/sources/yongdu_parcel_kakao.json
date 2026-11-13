@@ -1,0 +1,47 @@
+{
+  "retrieved_date": "2026-11-12",
+  "query": "서울특별시 동대문구 용두동 799",
+  "response": {
+    "documents": [
+      {
+        "address": {
+          "address_name": "서울 동대문구 용두동 799",
+          "b_code": "1123010200",
+          "h_code": "1123053300",
+          "main_address_no": "799",
+          "mountain_yn": "N",
+          "region_1depth_name": "서울",
+          "region_2depth_name": "동대문구",
+          "region_3depth_h_name": "용두동",
+          "region_3depth_name": "용두동",
+          "sub_address_no": "",
+          "x": "127.038695877539",
+          "y": "37.5770771695167"
+        },
+        "address_name": "서울 동대문구 용두동 799",
+        "address_type": "REGION_ADDR",
+        "road_address": {
+          "address_name": "서울 동대문구 고산자로 420",
+          "building_name": "힐스테이트 청량리 메트로블",
+          "main_building_no": "420",
+          "region_1depth_name": "서울",
+          "region_2depth_name": "동대문구",
+          "region_3depth_name": "용두동",
+          "road_name": "고산자로",
+          "sub_building_no": "",
+          "underground_yn": "N",
+          "x": "127.038746521172",
+          "y": "37.5771553592083",
+          "zone_no": "02560"
+        },
+        "x": "127.038695877539",
+        "y": "37.5770771695167"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "total_count": 1
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "동대문구 바뀐지번찾기 확인 레코드",
+  "source_url": "https://www.ddm.go.kr/www/selectLnmSearchWebList.do?key=991&pageIndex=2&pageUnit=10&searchCnd=all",
+  "retrieved_date": "2026-11-12",
+  "record_number": 261817,
+  "extracted_record": {
+    "address": "서울특별시 동대문구 용두동 26-14",
+    "replacement_address": "서울특별시 동대문구 용두동 799",
+    "evidence_url": "https://www.ddm.go.kr/www/selectLnmSearchWebList.do?key=991&pageIndex=2&pageUnit=10&searchCnd=all",
+    "change_date": "2026-02-27",
+    "reviewed_at": "2026-11-12",
+    "change_reason": "토지개발사업완료"
+  }
+}

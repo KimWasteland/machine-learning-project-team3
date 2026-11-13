@@ -218,3 +218,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local inputs, geocoding credentials/cache and reproducible row-level outputs
+.env.*
+!.env.example
+data/team_clean.csv
+data/raw.csv
+data/sources/*.xlsx
+결과물/preprocessing/
+*.csv.tmp
+
+# macOS Finder metadata
+.DS_Store

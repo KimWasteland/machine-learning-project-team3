@@ -1,0 +1,33 @@
+{
+  "retrieved_date": "2026-11-12",
+  "endpoint": "https://dapi.kakao.com/v2/local/search/keyword.json",
+  "query": "양원역 경의중앙선",
+  "response": {
+    "documents": [
+      {
+        "address_name": "서울 중랑구 망우동 269-5",
+        "category_group_code": "SW8",
+        "category_group_name": "지하철역",
+        "category_name": "교통,수송 > 지하철,전철 > 경의중앙선",
+        "distance": "",
+        "id": "21160860",
+        "phone": "1544-7788",
+        "place_name": "양원역 경의중앙선",
+        "place_url": "http://place.map.kakao.com/21160860",
+        "road_address_name": "서울 중랑구 송림길 147",
+        "x": "127.107946139148",
+        "y": "37.6066060557557"
+      }
+    ],
+    "meta": {
+      "is_end": true,
+      "pageable_count": 1,
+      "same_name": {
+        "keyword": "양원역 경의중앙선",
+        "region": [],
+        "selected_region": ""
+      },
+      "total_count": 3
+    }
+  }
+}

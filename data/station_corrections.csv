@@ -1,0 +1,2 @@
+﻿facility_id,latitude,longitude,source_url,source_date,review_reason
+subway:I4108:1204:경의중앙선,37.6066060557557,127.107946139148,http://place.map.kakao.com/21160860,2026-11-12,KRIC 서울 중랑구 송림길 147의 양원역 좌표 오류. 카카오의 역 이름·경의중앙선·도로명주소 일치 확인 후 좌표 보정. 근거: data/sources/yangwon_kakao.json

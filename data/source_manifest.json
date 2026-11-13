@@ -1,0 +1,58 @@
+[
+  {
+    "file": "data/team_clean.csv",
+    "title": "팀 final.csv (건축년도 결측 및 240배 기준 적용 후)",
+    "source_url": "https://drive.google.com/file/d/1qdKrQC3W_3olCuGlhG1stP9H69FoKbYZ/view",
+    "source_date": "2026-11-09",
+    "source_rows": 69215,
+    "retrieved_date": "2026-11-12",
+    "bytes": 6810524,
+    "sha256": "9749f719e5fe7c976dfc66638a7a516ccd02e870fd60f71d3bf05edbb36d5d44"
+  },
+  {
+    "file": "data/sources/stations.xlsx",
+    "title": "국가철도공단 도시광역철도 역사정보",
+    "source_url": "https://data.kric.go.kr/rips/M_01_01/detail.do?id=32",
+    "download_url": "https://data.kric.go.kr/rips/dataset/download.file?type=filedata&id=32&operation=1",
+    "source_date": "행별 데이터기준일자 참조",
+    "source_rows": 1099,
+    "retrieved_date": "2026-11-12",
+    "bytes": 313132,
+    "sha256": "cdf1d84a7e5c898b2aacd622783ba8ba9af35c40bee0561dc97d55ce8e063f94"
+  },
+  {
+    "file": "data/sources/universities.xlsx",
+    "title": "교육부 대학교 주소기반 좌표정보",
+    "source_url": "https://www.data.go.kr/data/15138981/fileData.do",
+    "source_date": "2025-11-26",
+    "source_rows": 2142,
+    "retrieved_date": "2026-11-12",
+    "bytes": 438999,
+    "sha256": "b1c9a4257218392e4ed9c10ea599ee67319f2102fc5f6cd4445b68d7eaa8e1d5"
+  },
+  {
+    "file": "data/sources/yangwon_kakao.json",
+    "title": "양원역 경의중앙선 카카오 장소 응답(좌표 보정 근거)",
+    "source_url": "http://place.map.kakao.com/21160860",
+    "source_date": "2026-11-12",
+    "retrieved_date": "2026-11-12",
+    "bytes": 974,
+    "sha256": "41d475e9ce6867293455a7b11c10eb2302a402b0e586cf26d2e708d2f1c4eda5"
+  },
+  {
+    "file": "data/sources/yongdu_parcel_history.json",
+    "title": "동대문구 공식 지번 변경 기록",
+    "source_url": "https://www.ddm.go.kr/www/selectLnmSearchWebList.do?key=991&pageIndex=2&pageUnit=10&searchCnd=all",
+    "retrieved_date": "2026-11-12",
+    "bytes": 644,
+    "sha256": "e72648c9fa4aac11e0d8cacb7922d47c4d8a986e68de13fbb9d9f1311cb25db0"
+  },
+  {
+    "file": "data/sources/yongdu_parcel_kakao.json",
+    "title": "용두동 799의 카카오 지번 응답",
+    "source_url": "https://developers.kakao.com/docs/ko/local/dev-guide#address-coord",
+    "retrieved_date": "2026-11-12",
+    "bytes": 1474,
+    "sha256": "38074b94bc9eccea00f3d0f63a36c11ef46adf4f4f15ea48aadd9030f829b45e"
+  }
+]
