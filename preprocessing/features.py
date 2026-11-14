@@ -1,16 +1,16 @@
-#features
+"""Generate distance and derived features from WBS 2.1–2.3 outputs."""
 
 from pathlib import Path
 import pandas as pd
-from haversine import haversine, Unit
 import numpy as np
 from sklearn.neighbors import BallTree
 
 
-#extract data
+DEFAULT_DATA_DIR = Path(__file__).resolve().parents[1] / "결과물" / "preprocessing"
+FEATURES_FILENAME = "features.csv"
 
-def make_features(data_dir, include_month =False):
-    geo = pd.read_csv(data_dir / "clean_geocoded.csv", encoding ="utf-8-sig")
+def make_features(data_dir=DEFAULT_DATA_DIR, include_month=False):
+    geo = pd.read_csv(data_dir / "clean_geocoded.csv", encoding="utf-8-sig", low_memory=False)
     facilities = pd.read_csv(data_dir / "facilities.csv")
     date = pd.to_datetime(geo['계약일'].astype(str), format= "%Y%m%d")
     geo["연식"] = date.dt.year - geo["건축년도"]
@@ -37,8 +37,8 @@ def make_features(data_dir, include_month =False):
             angles, _ = tree.query(home_rad, k =1)
             geo.loc[valid,column] = angles[:,0] * 6_371_000
 
-    geo.to_csv(data_dir / "features.csv", index=False, encoding = "utf-8-sig")
+    geo.to_csv(data_dir / FEATURES_FILENAME, index=False, encoding="utf-8-sig")
 
 
 if __name__ == "__main__":
-    make_features(Path(__file__).resolve().parent, include_month=False)
+    make_features()
