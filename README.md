@@ -74,3 +74,10 @@ git push origin feature/분석내용
 `Preprocessing_2_1_2_3.ipynb`에서 기존 EDA 이후의 정제·지오코딩·시설 좌표 구축을 실행하고 결과를 확인합니다.
 입력 자료, 처리 기준, 실행 명령과 결과 상태는 [전처리 안내](docs/preprocessing.md)를 참고하세요.
 카카오 REST API 키는 로컬 `.env`에만 저장합니다.
+
+### 후속 분석용 데이터셋
+
+- [clean_geocoded.csv](data/processed/clean_geocoded.csv) — 좌표가 결합된 거래 69,215행
+- [facilities.csv](data/processed/facilities.csv) — 지하철역·대학·업무지구 좌표 885행
+
+두 CSV는 UTF-8(BOM)으로 저장했습니다. 거리 계산에는 두 파일의 `latitude`와 `longitude` 열을 사용합니다.
