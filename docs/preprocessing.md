@@ -23,7 +23,7 @@ python -m preprocessing geocode --plan-only
 
 ## 2.4–2.5 거리·파생 변수 실행
 
-`결과물/preprocessing/`에 유효한 좌표를 담은 `clean_geocoded.csv`와 `facilities.csv`를 준비한 뒤 저장소 루트에서 `python -m preprocessing.features`를 실행한다. 같은 폴더에 `features.csv`가 생성된다. `Preprocessing_2_4_2_5.ipynb`에서도 같은 모듈을 실행하며, 거리 분포 그래프를 `거리분포.png`로 저장한다.
+저장소 루트에서 `python -m preprocessing.features`를 실행한다. 저장소에 포함된 `data/processed/clean_geocoded.csv`와 `data/processed/facilities.csv`를 읽고 `결과물/preprocessing/features.csv`를 생성한다. `Preprocessing_2_4_2_5.ipynb`에서도 같은 모듈을 실행하며, 거리 분포 그래프를 `거리분포.png`로 저장한다.
 
 ## 2.1 처리 기준
 

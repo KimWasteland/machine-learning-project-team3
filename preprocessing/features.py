@@ -6,10 +6,18 @@ import numpy as np
 from sklearn.neighbors import BallTree
 
 
-DEFAULT_DATA_DIR = Path(__file__).resolve().parents[1] / "결과물" / "preprocessing"
+REPO_ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_DATA_DIR = REPO_ROOT / "data" / "processed"
+DEFAULT_OUTPUT_DIR = REPO_ROOT / "결과물" / "preprocessing"
 FEATURES_FILENAME = "features.csv"
 
-def make_features(data_dir=DEFAULT_DATA_DIR, include_month=False):
+
+def make_features(data_dir=None, include_month=False, *, output_dir=None):
+    if output_dir is None:
+        output_dir = DEFAULT_OUTPUT_DIR if data_dir is None else data_dir
+    if data_dir is None:
+        data_dir = DEFAULT_DATA_DIR
+
     geo = pd.read_csv(data_dir / "clean_geocoded.csv", encoding="utf-8-sig", low_memory=False)
     facilities = pd.read_csv(data_dir / "facilities.csv")
     date = pd.to_datetime(geo['계약일'].astype(str), format= "%Y%m%d")
@@ -37,7 +45,8 @@ def make_features(data_dir=DEFAULT_DATA_DIR, include_month=False):
             angles, _ = tree.query(home_rad, k =1)
             geo.loc[valid,column] = angles[:,0] * 6_371_000
 
-    geo.to_csv(data_dir / FEATURES_FILENAME, index=False, encoding="utf-8-sig")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    geo.to_csv(output_dir / FEATURES_FILENAME, index=False, encoding="utf-8-sig")
 
 
 if __name__ == "__main__":
