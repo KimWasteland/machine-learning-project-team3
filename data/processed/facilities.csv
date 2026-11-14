@@ -1,0 +1,886 @@
+﻿facility_id,facility_type,name,campus_or_line,address,latitude,longitude,source_url,source_date
+business:강남,business,강남,강남역 2호선,서울특별시 강남구 강남대로 지하396(역삼동),37.49805,127.02795,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+business:광화문,business,광화문,광화문역 5호선,서울특별시 종로구 세종대로 지하172(세종로),37.571645,126.976568,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+business:여의도,business,여의도,여의도역 5호선,서울특별시 영등포구 여의나루로 지하40(여의도동),37.521678,126.924318,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1101:1801:경인선,subway,개봉역,경인선,서울시 구로구 경인로 40길 47,37.494698,126.858504,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1802:경인선,subway,오류동역,경인선,서울시 구로구 경인로 20길 13,37.4944,126.844551,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1803:경인선,subway,역곡역,경인선,경기도 부천시 원미구 역곡로 1(역곡동),37.48514,126.811622,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1804:경인선,subway,부천역,경인선,경기도 부천시 소사구 부천로 1,37.484066,126.782779,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1805:경인선,subway,송내역,경인선,경기도 부천시 소사구 송내대로 43,37.487626,126.753045,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1806:경인선,subway,부평역,경인선,인천시 부평구 광장로 16,37.489457,126.724584,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1807:경인선,subway,백운역,경인선,인천시 부평구 마장로 55번길 14,37.483301,126.707179,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1808:경인선,subway,동암역,경인선,인천시 부평구 동암광장로 10,37.470835,126.703016,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1809:경인선,subway,주안역,경인선,인천시 남구 주안로 95-19,37.465041,126.680702,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-12-31
+subway:I1101:1810:경인선,subway,제물포역,경인선,인천시 남구 경인로 129,37.466809,126.657165,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1811:경인선,subway,동인천역,경인선,인천시 중구 참외전로 119,37.475414,126.632598,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1812:경인선,subway,인천역,경인선,인천시 중구 제물량로 269,37.476364,126.616936,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1813:경인선,subway,구일역,경인선,서울시 구로구 구일로 133,37.495973,126.869201,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1815:경인선,subway,부개역,경인선,인천시 부평구 수변로 22,37.488479,126.740549,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1816:경인선,subway,간석역,경인선,인천시 남동구 석정로 522-14,37.464689,126.693408,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1817:경인선,subway,도원역,경인선,인천시 동구 참외전로 245,37.468604,126.642824,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1821:경인선,subway,온수역,경인선,서울시 구로구 부일로 872,37.492267,126.823399,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1822:경인선,subway,중동역,경인선,경기도 부천시 소사구 중동로 73,37.486664,126.764474,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:1823:경인선,subway,도화역,경인선,인천시 남구 숙골로 24번길 9,37.466154,126.66846,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1101:4804:경인선,subway,소사역,경인선,경기도 부천시 소사구 경인로 363,37.482755,126.795654,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I1103:0319:3호선,subway,지축,3호선,경기도 고양시 덕양구 삼송로 300(지축동),37.648151,126.913751,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0320:3호선,subway,구파발,3호선,서울특별시 은평구 진관2로 지하15-25 (진관동),37.636612,126.918827,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0321:3호선,subway,연신내,3호선,서울특별시 은평구 통일로 지하849(갈현동),37.619295,126.920959,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0322:3호선,subway,불광,3호선,서울특별시 은평구 통일로 지하723-1(대조동),37.610154,126.930183,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0323:3호선,subway,녹번,3호선,서울특별시 은평구 통일로 지하602-1(녹번동),37.600882,126.935758,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0324:3호선,subway,홍제,3호선,서울특별시 서대문구 통일로 지하440-1(홍제동),37.588851,126.944092,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0325:3호선,subway,무악재,3호선,서울특별시 서대문구 통일로 지하361(홍제동),37.582658,126.950131,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0326:3호선,subway,독립문,3호선,서울특별시 서대문구 통일로 지하247(현저동),37.574534,126.957902,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0327:3호선,subway,경복궁(정부서울청사),3호선,서울특별시 종로구 사직로 지하130(적선동),37.575844,126.973576,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0328:3호선,subway,안국,3호선,서울특별시 종로구 율곡로 지하62(안국동),37.576562,126.98547,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0329:3호선,subway,종로3가,3호선,서울특별시 종로구 돈화문로 지하30(묘동),37.571537,126.991837,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0330:3호선,subway,을지로3가,3호선,서울특별시 중구 을지로 지하129(을지로3가),37.566299,126.992616,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0331:3호선,subway,충무로,3호선,서울특별시 중구 퇴계로 지하214(필동2가),37.561382,126.994173,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0332:3호선,subway,동대입구,3호선,서울특별시 중구 동호로 지하256(장충동2가),37.55906,127.005273,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0333:3호선,subway,약수,3호선,서울특별시 중구 다산로 지하122(신당동),37.554554,127.010858,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0334:3호선,subway,금호,3호선,서울특별시 성동구 동호로 지하104(금호동4가),37.548269,127.015785,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0335:3호선,subway,옥수,3호선,서울특별시 성동구 동호로 21(옥수동),37.541653,127.017303,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0336:3호선,subway,압구정,3호선,서울특별시 강남구 압구정로 지하172(신사동),37.526169,127.028502,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0337:3호선,subway,신사,3호선,서울특별시 강남구 도산대로 지하102(신사동),37.516438,127.020247,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0338:3호선,subway,잠원,3호선,서울특별시 서초구 잠원로4길 지하46(잠원동),37.512989,127.011613,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0339:3호선,subway,고속터미널,3호선,서울특별시 서초구 신반포로 지하188(반포동),37.504953,127.004916,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0340:3호선,subway,교대(법원·검찰청),3호선,서울특별시 서초구 서초대로 지하294(서초동),37.49306,127.013796,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0341:3호선,subway,남부터미널(예술의전당),3호선,서울특별시 서초구 서초중앙로 지하31(서초동),37.48494,127.016289,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0342:3호선,subway,양재(서초구청),3호선,서울특별시 서초구 남부순환로 지하2585(서초동),37.48458,127.03423,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0343:3호선,subway,매봉,3호선,서울특별시 강남구 남부순환로 지하2744(도곡동),37.487114,127.046907,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0344:3호선,subway,도곡,3호선,서울특별시 강남구 남부순환로 지하2814(도곡동),37.491129,127.055694,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0345:3호선,subway,대치,3호선,서울특별시 강남구 남부순환로 지하2952(대치동),37.494601,127.063449,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0346:3호선,subway,학여울,3호선,서울특별시 강남구 남부순환로 지하3104(대치동),37.496787,127.0708601,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0347:3호선,subway,대청,3호선,서울특별시 강남구 일원로 지하2(일원동),37.493607,127.079526,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0348:3호선,subway,일원,3호선,서울특별시 강남구 일원로 지하121(일원동),37.48389,127.08416,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0349:3호선,subway,수서,3호선,서울특별시 강남구 광평로 지하270(수서동),37.4875,127.101924,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0350:3호선,subway,가락시장,3호선,서울특별시 송파구 송파대로 지하257(가락동),37.492318,127.1177,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0351:3호선,subway,경찰병원,3호선,서울특별시 송파구 중대로 지하149(가락동),37.495754,127.124198,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1103:0352:3호선,subway,오금,3호선,서울특별시 송파구 오금로 지하321(오금동),37.502288,127.128344,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0409:4호선,subway,불암산,4호선,서울특별시 노원구 상계로 305(상계동),37.67009,127.079004,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0410:4호선,subway,상계,4호선,서울특별시 노원구 상계로 182(상계동),37.660576,127.073199,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0411:4호선,subway,노원,4호선,서울특별시 노원구 상계로 69-1(상계동),37.656274,127.063183,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0412:4호선,subway,창동,4호선,서울특별시 도봉구 마들로11길 77(창동),37.653315,127.048304,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0413:4호선,subway,쌍문,4호선,서울특별시 도봉구 도봉로 지하 486-1(창동),37.648274,127.034381,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0414:4호선,subway,수유(강북구청),4호선,서울특별시 강북구 도봉로 지하338(수유동),37.637727,127.025371,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0415:4호선,subway,미아(서울사이버대학),4호선,서울특별시 강북구 도봉로 지하198(미아동),37.626435,127.026151,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0416:4호선,subway,미아사거리,4호선,서울특별시 강북구 도봉로 지하50(미아동),37.613276,127.030083,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0417:4호선,subway,길음,4호선,서울특별시 성북구 동소문로 지하248(길음동),37.603387,127.025053,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0418:4호선,subway,성신여대입구(돈암),4호선,서울특별시 성북구 동소문로 지하102(동선동4가),37.592882,127.016908,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0419:4호선,subway,한성대입구(삼선교),4호선,서울특별시 성북구 삼선교로 지하1(삼선동1가),37.58838,127.005951,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0420:4호선,subway,혜화,4호선,서울특별시 종로구 대학로 지하120(명륜4가),37.582116,127.001929,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0421:4호선,subway,동대문,4호선,서울특별시 종로구 율곡로 지하308(종로6가),37.57099,127.00925,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0422:4호선,subway,동대문역사문화공원(DDP),4호선,서울특별시 중구 장충단로 지하230(광희동2가),37.565141,127.007808,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0423:4호선,subway,충무로,4호선,서울특별시 중구 퇴계로 지하214(필동2가),37.561352,126.994573,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0424:4호선,subway,명동,4호선,서울특별시 중구 퇴계로 지하126(충무로2가),37.560955,126.986271,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0425:4호선,subway,회현(남대문시장),4호선,서울특별시 중구 퇴계로 지하54(남창동),37.558698,126.978346,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0426:4호선,subway,서울역,4호선,서울특별시 용산구 한강대로 지하392(동자동),37.553172,126.972706,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0427:4호선,subway,숙대입구(갈월),4호선,서울특별시 용산구 한강대로 지하306(갈월동),37.5447834,126.9721,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0428:4호선,subway,삼각지(전쟁기념관),4호선,서울특별시 용산구 한강대로 지하180(한강로1가),37.534457,126.972992,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0429:4호선,subway,신용산,4호선,서울특별시 용산구 한강대로 지하112(한강로2가),37.52909,126.96788,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0430:4호선,subway,이촌(국립중앙박물관),4호선,서울특별시 용산구 서빙고로 지하83(용산동5가),37.52919,126.9679818,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0431:4호선,subway,동작(현충원),4호선,서울특별시 동작구 현충로 257(동작동),37.503567,126.980171,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0432:4호선,subway,총신대입구(이수),4호선,서울특별시 동작구 동작대로 지하117(사당동),37.487521,126.982309,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0433:4호선,subway,사당,4호선,서울특별시 동작구  동작대로 지하3(사당동),37.476263,126.981636,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I1104:0434:4호선,subway,남태령,4호선,서울특별시 서초구 과천대로 지하816(방배동),37.464339,126.989081,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I11D1:D004:신분당선,subway,신사,신분당선,서울특별시 강남구 강남대로 620-2,37.5161252633129,127.019760916726,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D005:신분당선,subway,논현,신분당선,서울특별시 강남구 강남대로 492-2,37.5111153846379,127.021365807131,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D006:신분당선,subway,신논현,신분당선,서울특별시 강남구 강남대로 302-2,37.504555429592,127.024530640799,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D007:신분당선,subway,강남,신분당선,서울특별시 강남구 강남대로 지하 396,37.4973854397871,127.02787893753,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D008:신분당선,subway,양재(서초구청),신분당선,서울시 서초구 남부순환로 지하 2585,37.4844535239588,127.034099452522,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D009:신분당선,subway,양재시민의숲(매헌),신분당선,서울특별시 서초구 매헌로 지하 116,37.4709638768813,127.038420263319,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D010:신분당선,subway,청계산입구,신분당선,서울특별시 서초구 청계산로 지하 179,37.4487148450701,127.054339616958,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D011:신분당선,subway,판교,신분당선,경기도 성남시 분당구 판교역로 지하 160,37.3957147534829,127.111210738619,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D012:신분당선,subway,정자,신분당선,경기도 성남시 분당구 성남대로 지하 333 ,37.3682101915529,127.108385905864,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D013:신분당선,subway,미금,신분당선,경기도 성남시 성남대로 지하 163 (금곡동),37.3511833209472,127.108902778591,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D014:신분당선,subway,동천,신분당선,경기도 용인시 수지구 신수로 지하760,37.3386841329961,127.102793673668,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D015:신분당선,subway,수지구청,신분당선,경기도 용인시 수지구 풍덕천로 지하120 ,37.3230089609191,127.095581285703,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D016:신분당선,subway,성복,신분당선,경기도 용인시 수지구 수지로 지하134,37.3140425091456,127.080757826931,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D017:신분당선,subway,상현,신분당선,경기도 용인시 수지구 광교중앙로 지하312,37.2986852587224,127.06957991138,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D018:신분당선,subway,광교중앙(아주대),신분당선,경기도 수원시 영통구 도청로 지하45,37.2877375194967,127.052625032841,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I11D1:D019:신분당선,subway,광교(경기대),신분당선,경기도 수원시 영통구 대학로 55 신분당선 광교역,37.3017347422146,127.044856131638,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-06-18
+subway:I28A1:A01:인천국제공항선,subway,서울,인천국제공항선,서울특별시 용산구 청파로 378,37.55301784,126.9697643,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28A1:A02:인천국제공항선,subway,공덕,인천국제공항선,서울특별시 마포구 마포대로 92,37.5427105,126.9516296,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28A1:A03:인천국제공항선,subway,홍대입구,인천국제공항선,서울특별시 마포구 양화로 188,37.55774103,126.9264939,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28A1:A042:인천국제공항선,subway,마곡나루,인천국제공항선,서울특별시 강서구 마곡중앙로 지하 135,37.56581914,126.8276358,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28A1:A04:인천국제공항선,subway,디지털미디어시티,인천국제공항선,서울특별시 마포구 성암로 184,37.577355,126.898025,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28A1:A05:인천국제공항선,subway,김포공항,인천국제공항선,서울특별시 강서구 하늘길 77,37.56211652,126.8015442,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28A1:A06:인천국제공항선,subway,계양,인천국제공항선,인천광역시 계양구 다남로 24,37.571769,126.736319,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28A1:A071:인천국제공항선,subway,청라국제도시,인천국제공항선,인천광역시 서구 에코로 163,37.556509,126.624725,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28A1:A072:인천국제공항선,subway,영종,인천국제공항선,인천광역시 중구 백운로414번길 75,37.51209814,126.5242471,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28A1:A07:인천국제공항선,subway,검암,인천국제공항선,인천광역시 서구 검바위로 26,37.56915547,126.6735357,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28A1:A08:인천국제공항선,subway,운서,인천국제공항선,인천광역시 중구 흰바위로59번길 26,37.49284463,126.4936619,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28A1:A09:인천국제공항선,subway,공항화물청사,인천국제공항선,인천광역시 중구 공항동로135번길 86,37.45902611,126.4774333,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28A1:A10:인천국제공항선,subway,인천공항1터미널,인천국제공항선,인천광역시 중구 공항로 271,37.44760672,126.4523433,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28A1:A11:인천국제공항선,subway,인천공항2터미널,인천국제공항선,인천광역시 중구 공항로 272,37.46866,126.433415,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-05-31
+subway:I28K1:1755:수인선,subway,한대앞역,수인선,경기도 안산시 상록구 충장로 337,37.309985,126.853506,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1756:수인선,subway,중앙역,수인선,경기도 안산시 단원구 중앙대로 918,37.316055,126.838532,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1757:수인선,subway,고잔역,수인선,경기도 안산시 단원구 중앙대로 784 ,37.316821,126.823094,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1758:수인선,subway,초지역,수인선,경기도 안산시 단원구 중앙대로 620,37.320583,126.806151,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1759:수인선,subway,안산역,수인선,경기도 안산시 단원구 중앙대로 462,37.327006,126.788748,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1760:수인선,subway,능길역,수인선,경기도 안산시 단원구 황고개로 2,37.337488,126.767306,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1761:수인선,subway,정왕역,수인선,경기도 시흥시 마유로 418길 15,37.351816,126.742844,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1762:수인선,subway,오이도역,수인선,경기도 시흥시 역전로 430,37.361773,126.738437,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1873:수인선,subway,고색역,수인선,경기도 수원시 권선구 매송고색로 지하690(고색동),37.249829,126.9805899,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1874:수인선,subway,오목천역,수인선,경기도 수원시 권선구 삼천병마로 1576(오목천동),37.243011,126.9636354,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1875:수인선,subway,어천역,수인선,경기도 화성시 매송면 화성로 2227-5(어천리),37.250076,126.908805,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1876:수인선,subway,야목역,수인선,경기도 화성시 매송면 본오매송로 286(야목리),37.261211,126.884029,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1877:수인선,subway,사리역,수인선,경기도 안산시 상록구 충장로 103(사동),37.290809,126.857172,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1878:수인선,subway,달월역,수인선,경기도 시흥시 서해안로 736번길 55(월곶동),37.379993,126.745431,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1879:수인선,subway,월곶역,수인선,경기도 시흥시 월곶중앙로 14번길 56,37.39189,126.742741,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1880:수인선,subway,소래포구역,수인선,인천시 남동구 소래역로 51,37.400963,126.733533,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1881:수인선,subway,인천논현역,수인선,인천시 남동구 청능대로 567,37.400641,126.722495,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1882:수인선,subway,호구포역,수인선,인천시 남동구 호구포로 205,37.401622,126.708682,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1883:수인선,subway,남동인더스파크역,수인선,인천시 남동구 은청로 17,37.407668,126.695613,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1884:수인선,subway,원인재역,수인선,인천시 연수구 벚꽃로 195,37.412921,126.686952,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1885:수인선,subway,연수역,수인선,인천시 연수구 벚꽃로 115,37.417769,126.678991,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1886:수인선,subway,송도역,수인선,인천시 연수구 비류대로 175(옥련동),37.429714,126.654486,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1888:수인선,subway,인하대역,수인선,인천시 남구 용현동 294-3,37.448191,126.649832,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1889:수인선,subway,숭의역,수인선,인천시 남구 인주대로 지하6,37.460891,126.638035,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1890:수인선,subway,신포역,수인선,인천시 중구 우현로 지하 3,37.468442,126.624509,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I28K1:1891:수인선,subway,인천역,수인선,인천시 중구 제물량로 269,37.476364,126.6174236,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:0124:1호선,subway,청량리(서울시립대입구),1호선,서울특별시 동대문구 왕산로 지하205(전농동),37.580148,127.045063,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I4101:0125:1호선,subway,제기동,1호선,서울특별시 동대문구 왕산로 지하93(제기동),37.578116,127.034902,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I4101:0126:1호선,subway,신설동,1호선,서울특별시 동대문구 왕산로 지하1(신설동),37.576117,127.02471,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I4101:0127:1호선,subway,동묘앞,1호선,서울특별시 종로구 종로 359(숭인동),37.573265,127.016459,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I4101:0128:1호선,subway,동대문,1호선,서울특별시 종로구 종로 지하302(창신동),37.571646,127.01069,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I4101:0129:1호선,subway,종로5가,1호선,서울특별시 종로구 종로 지하216(종로5가),37.570971,127.0019,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I4101:0130:1호선,subway,종로3가,1호선,서울특별시 종로구 종로 지하129(종로3가),37.570429,126.992095,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I4101:0131:1호선,subway,종각,1호선,서울특별시 종로구 종로 지하55(종로1가),37.570203,126.983116,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I4101:0132:1호선,subway,시청,1호선,서울특별시 중구 세종대로 지하101(정동),37.565211,126.977207,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I4101:0133:1호선,subway,서울역,1호선,서울특별시 중구 세종대로 지하2(남대문로 5가),37.55585,126.972103,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I4101:1002:경부선,subway,남영역,경부선,서울시 용산구 한강대로 77길 25(갈월동),37.540597,126.971171,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1003:경부선,subway,용산역,경부선,서울시 용산구 한강대로 23길 55(한강로 3가 40-999),37.52989,126.964775,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1004:경부선,subway,노량진역,경부선,서울시 동작구 노량진로 151,37.514072,126.941671,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1005:경부선,subway,대방역,경부선,서울시 영등포구 여의대방로 300,37.513392,126.926407,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1006:경부선,subway,영등포역,경부선,서울시 영등포구 경인로 846(영등포동 1가 618-496),37.515756,126.907411,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1007:경부선,subway,신도림역,경부선,서울시 구로구 새말로 117-21,37.508983,126.891513,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1032:경부선,subway,신길역,경부선,서울시 영등포구 영등포로 327,37.517018,126.917743,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1701:경부선,subway,구로역,경부선,서울시 구로구 구로중앙로 174,37.503178,126.882037,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1702:경부선,subway,가산디지털단지역,경부선,서울시 금천구 벚꽃로 309,37.481568,126.882628,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1703:경부선,subway,금천구청역,경부선,서울시 금천구 시흥대로 63길 91,37.45576,126.894344,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1704:경부선,subway,석수역,경부선,경기도 안양시 만안구 경수대로 1431,37.435161,126.902233,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1705:경부선,subway,관악역,경부선,경기도 안양시 만안구 경수대로 1273번길 46,37.419578,126.908476,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1706:경부선,subway,안양역,경부선,경기도 안양시 만안구 만안로 232,37.401929,126.922647,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1707:경부선,subway,명학역,경부선,경기도 안양시 만안구 만안로 20,37.384435,126.935579,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1708:경부선,subway,금정역,경부선,경기도 군포시 군포로 750,37.371957,126.943411,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1709:경부선,subway,군포역,경부선,경기도 군포시 군포역1길 27,37.353732,126.948517,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1710:경부선,subway,의왕역,경부선,경기도 의왕시 철도박물관로 66(삼동),37.320648,126.948099,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1711:경부선,subway,성균관대역,경부선,경기도 수원시 장안구 서부로 2149,37.300344,126.970861,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1712:경부선,subway,화서역,경부선,경기도 수원시 팔달구 덕영대로 692,37.28399,126.989581,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1713:경부선,subway,수원역,경부선,경기도 수원시 팔달구 덕영대로 924,37.266162,126.999821,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1714:경부선,subway,독산역,경부선,서울시 금천구 벚꽃로 115,37.465994,126.889508,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1715:경부선,subway,세류역,경부선,경기도 수원시 권선구 정조로 393-1,37.244102,127.013772,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1716:경부선,subway,병점역,경부선,경기도 화성시 떡전골로 97,37.206821,127.033268,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1717:경부선,subway,세마역,경부선,경기도 오산시 세마역로 88,37.187288,127.043279,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1718:경부선,subway,오산대역,경부선,경기도 오산시 청학로 236,37.169401,127.063081,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1719:경부선,subway,오산역,경부선,경기도 오산시 오산동 역광장로 59,37.145472,127.066708,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1720:경부선,subway,진위역,경부선,경기도 평택시 경기대로 1855,37.109771,127.062342,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1721:경부선,subway,송탄역,경부선,경기도 평택시 신장동 송탄공원로 43,37.075376,127.054397,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1722:경부선,subway,서정리역,경부선,경기도 평택시 탄현로 51,37.056459,127.052844,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1723:경부선,subway,평택지제역,경부선,경기도 평택시 경기대로 777,37.018822,127.070269,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1724:경부선,subway,평택역,경부선,경기도 평택시 평택로 51,36.990559,127.085496,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1725:경부선,subway,성환역,경부선,충남 천안시 서북구 성환읍 성환1로 237-5(성환리 449-128),36.915781,127.127007,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1726:경부선,subway,직산역,경부선,충남 천안시 서북구 직산읍 천안대로 1471-33,36.870921,127.143774,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1727:경부선,subway,두정역,경부선,충남 천안시 서북구 두정로 289(두정동 84-1),36.833791,127.148905,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1729:경부선,subway,당정역,경부선,경기도 군포시 당정역로 91,37.34338,126.948388,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1749:경부선,subway,서동탄역,경부선,경기도 오산시 외삼미로 15번길 75-60,37.195675,127.051893,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4101:1750:경부선,subway,광명역,경부선,경기도 광명시 광명역로 21,37.415995,126.884523,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1003:경원선,subway,용산역,경원선,서울시 용산구 한강대로 23길 55(한강로 3가 40-999),37.52989,126.964775,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1008:경원선,subway,이촌역,경원선,서울시 용산구 이촌로 71길 42,37.522476,126.973816,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1009:경원선,subway,서빙고역,경원선,서울시 용산구 서빙고로 238(서빙고동 241-11),37.51961,126.988358,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1010:경원선,subway,한남역,경원선,서울시 용산구 독서당로6길 12-13(한남동),37.529361,127.008984,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1011:경원선,subway,옥수역,경원선,서울시 성동구 동호로 지하21(옥수동),37.540514,127.018698,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1012:경원선,subway,응봉역,경원선,서울시 성동구 고산자로 123(응봉동),37.550433,127.034824,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1013:경원선,subway,왕십리역,경원선,서울시 성동구 왕십리 광장로 17(행당동),37.561728,127.038405,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1014:경원선,subway,청량리역,경원선,서울시 동대문구 왕산로 214,37.580543,127.048077,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1015:경원선,subway,회기역,경원선,서울시 동대문구 회기로196(휘경동 317-101),37.589602,127.057936,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1016:경원선,subway,외대앞역,경원선,서울시 동대문구 휘경로 27(이문동 360-5),37.596157,127.063572,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1017:경원선,subway,신이문역,경원선,서울시 동대문구 한천로 472(이문로 7),37.601829,127.067347,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1018:경원선,subway,석계역,경원선,서울시 노원구 화랑로 341(월계동 36-4),37.615206,127.065594,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1019:경원선,subway,광운대역,경원선,서울시 노원구 석계로 98-2(광운대역),37.62357,127.06181,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1020:경원선,subway,월계역,경원선,서울시 노원구 월계로 53길 40(월계2동 261),37.633114,127.058835,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1021:경원선,subway,녹천역,경원선,서울시 도봉구 덕릉로 376(창동),37.644599,127.051406,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1022:경원선,subway,창동역,경원선,서울시 도봉구 마들로 11길 77(창1동 135-86),37.653181,127.047663,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1901:경원선,subway,방학역,경원선,서울시 도봉구 도봉로 150다길 3,37.667471,127.044295,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1902:경원선,subway,도봉역,경원선,서울시 도봉구 도봉로 170길 2,37.679441,127.045521,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1903:경원선,subway,도봉산역,경원선,서울시 도봉구 도봉로 964-33,37.689603,127.046047,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1904:경원선,subway,망월사역,경원선,경기도 의정부시 평화로 221,37.710499,127.047361,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1905:경원선,subway,회룡역,경원선,경기도 의정부시 평화로 363,37.724037,127.047319,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1906:경원선,subway,의정부역,경원선,경기도 의정부시 평화로 525,37.73873,127.045891,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1907:경원선,subway,가능역,경원선,경기도 의정부시 평화로 633,37.748362,127.044251,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1908:경원선,subway,녹양역,경원선,경기도 의정부시 평화로 757(녹양동 973),37.759416,127.042272,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1909:경원선,subway,양주역,경원선,경기도 양주시 평화로 919(남방동 94-1),37.774281,127.044719,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1910:경원선,subway,덕계역,경원선,경기도 양주시 고덕로 139번길 317,37.818761,127.056676,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1911:경원선,subway,덕정역,경원선,경기도 양주시 화합로 1356,37.843216,127.061511,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1912:경원선,subway,지행역,경원선,경기도 동두천시 평화로 2285(지행동),37.892361,127.055734,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1913:경원선,subway,동두천중앙역,경원선,경기도 동두천시 동두천로 228(생연동 682),37.901818,127.056528,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1914:경원선,subway,보산역,경원선,경기도 동두천시 평화로 2539(보산동),37.914268,127.057134,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1915:경원선,subway,동두천역,경원선,경기도 동두천시 평화로 2687(동두천동 245-210),37.927569,127.054825,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1916:경원선,subway,소요산역,경원선,경기도 동두천시 평화로 2925(상봉암동 126),37.948608,127.061007,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1917:경원선,subway,청산역,경원선,경기도 연천군 청산면 초성리 170-1,37.995138,127.074097,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1918:경원선,subway,전곡역,경원선,경기도 연천군 전곡읍 전곡역로 75(전곡리),38.024041,127.071913,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4102:1919:경원선,subway,연천역,경원선,경기도 연천군 연천읍 연천로 273-7(차탄리),38.100485,127.07368,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1450:안산과천선,subway,선바위역,안산과천선,경기도 과천시 중앙로 440,37.451854,127.002164,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1451:안산과천선,subway,경마공원역,안산과천선,경기도 과천시 경마공원대로 105,37.443987,127.007899,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1452:안산과천선,subway,대공원역,안산과천선,경기도 과천시 대공원로 50,37.435724,127.006474,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1453:안산과천선,subway,과천역,안산과천선,경기도 과천시 별양로 지하 177,37.432805,126.996404,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1454:안산과천선,subway,정부과천청사역,안산과천선,경기도 과천시 중앙로 지하 100,37.426445,126.989802,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1455:안산과천선,subway,인덕원역,안산과천선,경기도 안양시 동안구 흥안대로 529,37.401901,126.976718,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1456:안산과천선,subway,평촌역,안산과천선,경기도 안양시 동안구 부림로 지하 123,37.394346,126.963881,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1457:안산과천선,subway,범계역,안산과천선,경기도 안양시 동안구 동안로 지하 130,37.389783,126.950752,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1708:안산과천선,subway,금정역,안산과천선,경기도 군포시 군포로 750,37.371957,126.943611,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1751:안산과천선,subway,산본역,안산과천선,경기도 군포시 번영로 504,37.358019,126.932969,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1752:안산과천선,subway,대야미역,안산과천선,경기도 군포시 대야1로 28,37.328304,126.917161,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1753:안산과천선,subway,반월역,안산과천선,경기도 안산시 상록구 건건로 119-10,37.312244,126.903684,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1754:안산과천선,subway,상록수역,안산과천선,경기도 안산시 상록구 상록수로 61,37.302845,126.866533,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1755:안산과천선,subway,한대앞역,안산과천선,경기도 안산시 상록구 충장로 337,37.309685,126.853656,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1756:안산과천선,subway,중앙역,안산과천선,경기도 안산시 단원구 중앙대로 918,37.316055,126.838532,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1757:안산과천선,subway,고잔역,안산과천선,경기도 안산시 단원구 중앙대로 784,37.316821,126.823094,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1758:안산과천선,subway,초지역,안산과천선,경기도 안산시 단원구 중앙대로 620,37.320583,126.806151,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1759:안산과천선,subway,안산역,안산과천선,경기도 안산시 단원구 중앙대로 462,37.327006,126.788748,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1760:안산과천선,subway,능길역,안산과천선,경기도 안산시 단원구 황고개로 2,37.337488,126.767306,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1761:안산과천선,subway,정왕역,안산과천선,경기도 시흥시 마유로 418길 15,37.351816,126.742844,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1762:안산과천선,subway,오이도역,안산과천선,경기도 시흥시 역전로 430,37.361773,126.738437,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4103:1763:안산과천선,subway,수리산역,안산과천선,경기도 군포시 번영로 385,37.350297,126.925537,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4104:0405:진접선,subway,진접역,진접선,경기도 남양주시 진접읍 경복대로 지하 244,37.720472,127.203167,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-08-31
+subway:I4104:0406:진접선,subway,오남역,진접선,경기도 남양주시 오남읍 진건오남로 지하 929,37.7054056,127.191644,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-08-31
+subway:I4104:0408:진접선,subway,별내별가람역,진접선,경기도 남양주시 별내3로 지하 345,37.667833,127.116167,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-08-31
+subway:I4105:1013:분당선,subway,왕십리역,분당선,서울시 성동구 왕십리 광장로 17(행당동),37.5610128,127.038705,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1023:분당선,subway,선릉역,분당선,서울시 강남구 테헤란로 지하 340,37.504479,127.048941,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1024:분당선,subway,한티역,분당선,서울시 강남구 선릉로 지하 228,37.496208,127.052883,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1025:분당선,subway,도곡역,분당선,서울시 강남구 남부순환로 지하 2814,37.490914,127.055393,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1026:분당선,subway,구룡역,분당선,서울시 강남구 개포동 175-3,37.486985,127.059496,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1027:분당선,subway,개포동역,분당선,서울시 강남구 개포동 지하 420(개포동),37.489112,127.066027,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1028:분당선,subway,대모산입구역,분당선,서울특별시 강남구 개포로 522,37.491347,127.072702,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1030:분당선,subway,수서역,분당선,서울시 강남구 광평로 지하 270(수서동),37.487633,127.101118,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1031:분당선,subway,복정역,분당선,서울특별시 송파구 송파대로 6,37.469753,127.126627,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1846:분당선,subway,수원역(분당),분당선,경기도 수원시 팔달구 덕영대로 944,37.266162,127.000082,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1847:분당선,subway,서울숲역,분당선,서울시 성동구 왕십리로 지하 77,37.543647,127.044686,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1848:분당선,subway,압구정로데오역,분당선,서울시 강남구 압구정동 495(강남구 압구정로 지하 402),37.527385,127.040555,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1849:분당선,subway,강남구청역,분당선,서울시 강남구 학동로 지하 364,37.516572,127.041575,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1850:분당선,subway,선정릉역,분당선,서울시 강남구 선릉로 지하 580(삼성동),37.510775,127.043717,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1851:분당선,subway,가천대역,분당선,경기도 성남시 수정구 성남대로 1332,37.448784,127.126677,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1852:분당선,subway,태평역,분당선,경기도 성남시 수정구 성남대로 지하 1229번지,37.439842,127.127746,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1853:분당선,subway,모란역,분당선,경기도 성남시 중원구 성남대로 지하 1147(성남동 1575),37.432124,127.129064,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1854:분당선,subway,야탑역,분당선,경기도 성남시 성남대로 지하 903(야탑동 688-1),37.41132,127.128661,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1855:분당선,subway,서현역,분당선,경기도 성남시 분당구 성남대로 지하 601,37.384931,127.123249,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1856:분당선,subway,수내역,분당선,경기도 성남시 분당구 성남대로 지하 491(수내동),37.378435,127.114216,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1857:분당선,subway,정자역,분당선,경기도 성남시 분당구 성남대로 지하 333(정자동),37.366037,127.108091,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1858:분당선,subway,미금역,분당선,경기도 성남시 수정구 성남대로 지하 156,37.350078,127.108952,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1859:분당선,subway,오리역,분당선,경기도 성남시 분당구 성남대로 지하 55(구미동 795),37.339832,127.108985,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1860:분당선,subway,이매역,분당선,경기도 성남시 성남대로 지하 738,37.395846,127.128272,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1861:분당선,subway,보정역,분당선,경기도 용인시 기흥구 용구대로 2560  _x000D_,37.31274,127.108219,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1862:분당선,subway,죽전역,분당선,경기도 용인시 수지구 포은대로 530(죽전동 1014),37.324575,127.107385,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1863:분당선,subway,구성역,분당선,경기도 용인시 기흥구 용구대로 2403,37.299013,127.105664,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1864:분당선,subway,신갈역,분당선,경기도 용인시 기흥구 기흥로 136,37.286127,127.111311,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1865:분당선,subway,기흥역,분당선,경기도 용인시 중부대로 460,37.275657,127.115944,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1866:분당선,subway,상갈역,분당선,경기도 용인시 기흥구 금화로 지하 40,37.261797,127.108718,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1867:분당선,subway,청명역,분당선,경기도 수원시 영통구 봉영로 지하 1670,37.259485,127.078945,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1868:분당선,subway,영통역,분당선,경기도 수원시 영통구 봉영로 지하 1560,37.251521,127.071341,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1869:분당선,subway,망포역,분당선,경기도 수원시 영통구 봉영로 지하 1520,37.245793,127.057367,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1870:분당선,subway,매탄권선역,분당선,경기도 수원시 영통구 권선로 841,37.252458,127.040824,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1871:분당선,subway,수원시청역,분당선,경기도 수원시 권선구 효원로 270,37.261941,127.030736,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4105:1872:분당선,subway,매교역,분당선,경기도 수원시 팔달구 효원로 126,37.265502,127.015657,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4106:1948:일산선,subway,원흥역,일산선,"경기도 고양시 덕양구 권율대로 681 (원흥동, 원흥역) 원흥역",37.650709,126.873239,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4106:1949:일산선,subway,지축역,일산선,경기도 고양시 덕양구 삼송로 300(지축동),37.648114,126.913746,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-12-31
+subway:I4106:1950:일산선,subway,삼송역,일산선,경기도 고양시 덕양구 삼송로 194,37.653096,126.895559,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4106:1951:일산선,subway,원당역,일산선,경기도 고양시 덕양구 덕양대로 1429(성사1동 4100-7),37.653103,126.842891,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4106:1952:일산선,subway,화정역,일산선,경기도 고양시 덕양구 화정로 60 화정역,37.634708,126.832503,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4106:1953:일산선,subway,대곡역,일산선,경기도 고양시 덕양구 대주로 107번길 71-81(대장동 420-1),37.631629,126.811025,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4106:1954:일산선,subway,백석역,일산선,경기도 고양시 일산동구 중앙로 1042,37.642973,126.788109,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4106:1955:일산선,subway,마두역,일산선,경기도 고양시 일산동구 중앙로 지하 1180(마두동),37.652185,126.777641,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4106:1956:일산선,subway,정발산역,일산선,경기도 고양시 일산동구 마두 1동 1123(일산동구 중앙로 1270),37.659709,126.773254,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4106:1957:일산선,subway,주엽역,일산선,경기도 고양시 일산서구 중앙로 1432(주엽동 166-7),37.670138,126.761232,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4106:1958:일산선,subway,대화역,일산선,경기도 고양시 일산서구 중앙로 1569(대화동 2221),37.675883,126.747756,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1014:경의중앙선,subway,청량리역,경의중앙선,서울시 동대문구 왕산로 214,37.580043,127.047588,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1015:경의중앙선,subway,회기역,경의중앙선,서울시 동대문구 회기로196(휘경동 317-101),37.589802,127.057936,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1019:경의중앙선,subway,광운대역,경의중앙선,서울시 노원구 석계로 98-2(광운대역),37.6239,127.062,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1019:경춘선,subway,광운대역,경춘선,서울시 노원구 석계로 98-2(광운대역),37.623635,127.061975,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-12-31
+subway:I4108:1201:경의중앙선,subway,중랑역,경의중앙선,서울특별시 중랑구 중랑역로 9,37.594948,127.076152,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1201:경춘선,subway,중랑역,경춘선,서울특별시 중랑구 중랑역로 9,37.594948,127.076152,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-12-31
+subway:I4108:1202:경의중앙선,subway,상봉역,경의중앙선,서울시 중랑구 망우로 297(상봉1동 100-9번지),37.596754,127.085553,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1202:경춘선,subway,상봉역,경춘선,서울시 중랑구 망우로 297(상봉1동 100-9번지),37.595254,127.085853,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-12-31
+subway:I4108:1203:경의중앙선,subway,망우역,경의중앙선,서울시 중랑구 망우로 55길 11-10,37.599288,127.092318,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1204:경의중앙선,subway,양원역,경의중앙선,서울시 중랑구 송림길 147(망우동),37.6066060557557,127.107946139148,http://place.map.kakao.com/21160860,2026-11-12
+subway:I4108:1205:경의중앙선,subway,구리역,경의중앙선,경기도 구리시 건원대로 34번길 32-29(인창동 244-2),37.60326,127.143373,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1206:경의중앙선,subway,도농역,경의중앙선,경기도 남양주시 경춘로 433(도농동 56-1),37.608756,127.161105,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1207:경의중앙선,subway,양정역,경의중앙선,경기도 남양주시 경강로 237(이패동 398-32),37.604269,127.194602,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1208:경의중앙선,subway,덕소역,경의중앙선,경기도 남양주시 와부읍 덕서로 56(덕소리 590-17),37.586892,127.208835,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1209:경의중앙선,subway,도심역,경의중앙선,경기도 남양주시 와부읍 덕소로 237(도곡리 1024-2),37.579628,127.222798,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1210:경의중앙선,subway,팔당역,경의중앙선,경기도 남양주시 와부읍 팔당로 107번길,37.547321,127.243896,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1211:경의중앙선,subway,운길산역,경의중앙선,경기도 남양주시 조안면 운길산로 20,37.554659,127.310089,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1212:경의중앙선,subway,양수역,경의중앙선,경기도 양평군 양서면 목왕로 55-10,37.545998,127.328948,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1213:경의중앙선,subway,신원역,경의중앙선,경기도 양평군 양서면 신원역길 7  _x000D_,37.525921,127.372745,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1214:경의중앙선,subway,국수역,경의중앙선,경기도 양평군 양서면 국수역길 45,37.516171,127.399402,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1215:경의중앙선,subway,아신역,경의중앙선,경기도 양평군 옥천면 아신역길 1길 23-3,37.513954,127.443238,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1216:경의중앙선,subway,오빈역,경의중앙선,경기도 양평군 양평읍 덕바위길 58,37.506061,127.474053,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1217:경의중앙선,subway,양평역,경의중앙선,경기도 양평군 양평읍 역전길 30,37.492674,127.491858,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1218:경의중앙선,subway,원덕역,경의중앙선,경기도 양평군 양평읍 원덕흑천길 138,37.468585,127.547468,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1219:경의중앙선,subway,용문역,경의중앙선,경기도 양평군 용문면 다문리 748-2,37.482085,127.594251,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1220:경의중앙선,subway,지평역,경의중앙선,경기도 양평군 지평면 지평역길 32,37.476496,127.629681,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1251:경의중앙선,subway,서울역(경의선),경의중앙선,서울시 중구 한강대로 405,37.556713,126.97138700000001,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1252:경의중앙선,subway,신촌역,경의중앙선,서울특별시 서대문구 신촌역로 30 신촌민자역사,37.559768,126.942308,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1261:경의중앙선,subway,효창공원앞역,경의중앙선,서울시 용산구 용문동 5-157,37.538789,126.962339,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1262:경의중앙선,subway,공덕역,경의중앙선,서울시 마포구 공덕동 마포대로 92,37.542711,126.952134,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1263:경의중앙선,subway,서강대역,경의중앙선,서울시 마포구 서강로 지하 118,37.552132,126.935389,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1264:경의중앙선,subway,홍대입구역,경의중앙선,서울시 마포구 양화로 지하 188,37.55758,126.926833,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1265:경의중앙선,subway,가좌역,경의중앙선,서울시 서대문구 수색로 27(남가좌동),37.568611,126.914841,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1266:경의중앙선,subway,디지털미디어시티역,경의중앙선,서울시 은평구 수색로 193(수색동 37-2),37.577964,126.900421,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1267:경의중앙선,subway,수색역,경의중앙선,서울시 은평구 수색로 261-1,37.580855,126.895681,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1268:경의중앙선,subway,한국항공대,경의중앙선,경기도 고양시 덕양구 화랑로 53(화전동 183-10),37.603102,126.868291,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1269:경의중앙선,subway,강매역,경의중앙선,경기도 고양시 덕양구 소원로 202,37.612396,126.844537,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1270:경의중앙선,subway,행신역,경의중앙선,경기도 고양시 덕양구 행신동 충경로 124번지(행신2동 812),37.612125,126.834063,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1271:경의중앙선,subway,능곡역,경의중앙선,경기도 고양시 덕양구 토당로 35(토당동 454-3),37.618741,126.82089,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1272:경의중앙선,subway,곡산역,경의중앙선,경기도 고양시 일산동구 경의로 160(백석동),37.645729,126.801877,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1273:경의중앙선,subway,백마역,경의중앙선,경기도 고양시 일산동구 경의로 318(풍동 482-8),37.658346,126.794401,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1274:경의중앙선,subway,풍산역,경의중앙선,경기도 고양시 일산동구 경의로 486(풍동),37.672173,126.786355,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1275:경의중앙선,subway,일산역,경의중앙선,경기도 고양시 일산서구 경의로 672,37.682231,126.769521,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1276:경의중앙선,subway,탄현역,경의중앙선,경기도 고양시 일산서구 경의로 856(덕이동),37.694114,126.761075,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1277:경의중앙선,subway,야당역,경의중앙선,경기도 파주시 소리천로 10,37.712749,126.761535,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1278:경의중앙선,subway,운정역,경의중앙선,경기도 파주시 운정역길 368(야당동 299-4번지),37.725441000000004,126.767076,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1279:경의중앙선,subway,금릉역,경의중앙선,경기도 파주시 금릉역로85,37.751295,126.765401,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1280:경의중앙선,subway,금촌역,경의중앙선,경기도 파주시 새꽃로 193,37.766106,126.774515,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1282:경의중앙선,subway,월롱역,경의중앙선,경기도 파주시 월롱면 통일로 980,37.796201,126.792574,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1283:경의중앙선,subway,파주역,경의중앙선,경기도 파주시 파주읍 주라위길 38,37.815391,126.792426,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1284:경의중앙선,subway,문산역,경의중앙선,경기도 파주시 문산읍 문산역로 94,37.854565,126.787531,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1285:경의중앙선,subway,임진강역,경의중앙선,경기도 파주시 문산읍 임진각로 115(문산읍),37.888364,126.746777,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1286:경의중앙선,subway,운천역,경의중앙선,경기도 파주시 문산읍 통일로2033번길3,37.880008,126.769713,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4108:1953:경의중앙선,subway,대곡역,경의중앙선,경기도 고양시 덕양구 대주로 107번길 71-81(대장동 420-1),37.631629,126.810225,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1203:경춘선,subway,망우역,경춘선,서울시 중랑구 망우로 55길 11-10,37.599988,127.092031,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1311:경춘선,subway,신내역,경춘선,서울시 중랑구 망우동 320-2,37.612855,127.103277,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1312:경춘선,subway,갈매역,경춘선,경기도 구리시 갈매동 경춘북로 229(갈매동 502-18),37.634135,127.114803,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1313:경춘선,subway,별내역,경춘선,경기도 남양주시 경춘북로 375(별내동 182-5),37.642221,127.127208,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1314:경춘선,subway,퇴계원역,경춘선,경기도 남양주시 퇴계원면 경춘북로 545(퇴계원리 218-8),37.648316,127.143858,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1315:경춘선,subway,사릉역,경춘선,경기도 남양주시 진건읍 진건우회로 72-8(사능리 590-2),37.651145,127.176839,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1316:경춘선,subway,금곡역,경춘선,경기도 남양주시 경춘로 903(금곡동 404-276),37.637414,127.207931,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1317:경춘선,subway,평내호평역,경춘선,경기도 남양주시 경춘로 1375(평내동 156),37.653229,127.244452,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1318:경춘선,subway,천마산역,경춘선,경기도 남양주시 화도읍 묵현로 25번길 37,37.658995,127.285731,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1319:경춘선,subway,마석역,경춘선,경기도 남양주시 화도읍 마석우리 241-4,37.652328,127.311713,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1320:경춘선,subway,대성리역,경춘선,경기도 가평군 청평면 경춘로 88(대성리 393),37.683909,127.379165,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1321:경춘선,subway,청평역,경춘선,경기도 가평군 청평면 청평역로 97-33(청평리 125-1),37.735484,127.426541,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1322:경춘선,subway,상천역,경춘선,경기도 가평군 청평면 상천역로 29(상천리 1261),37.770305,127.4542,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1323:경춘선,subway,가평역,경춘선,경기도 가평군 가평읍 문화로 13-42(달전리 567),37.814515,127.510693,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1324:경춘선,subway,굴봉산역,경춘선,강원도 춘천시 남산면 서백길 192(백양리 588-30),37.832086,127.557732,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1325:경춘선,subway,백양리역,경춘선,강원도 춘천시 남산면 북한강변길 690(강촌리 680-7),37.830881,127.589085,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1326:경춘선,subway,강촌역,경춘선,강원도 춘춘시 남산면 강촌로 150(방곡리 409),37.805728,127.634054,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1327:경춘선,subway,김유정역,경춘선,강원도 춘천시 신동면 김유정로 1435(신동면 증리 859-3),37.818475,127.714302,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1328:경춘선,subway,남춘천역,경춘선,강원도 춘천시 영서로 2260(퇴계동 633-2),37.864071,127.723761,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K2:1329:경춘선,subway,춘천역,경춘선,강원도 춘천시 평화로 1(근화동 190),37.884391,127.716603,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K5:1501:경강선,subway,판교역,경강선,경기도 성남시 분당구 판교역로 160,37.394798,127.111135,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K5:1502:경강선,subway,이매역,경강선,경기도 성남시 분당구 성남대로 738,37.394736,127.127048,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K5:1503:경강선,subway,삼동역,경강선,경기도 광주시 순암로 451,37.408731,127.203447,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K5:1504:경강선,subway,경기광주역,경강선,경기도 광주시 광주역로 10 경기광주역사,37.398974,127.253201,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K5:1505:경강선,subway,초월역,경강선,경기도 광주시 초월읍 경충대로 1066,37.373389,127.299996,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K5:1506:경강선,subway,곤지암역,경강선,경기도 광주시 곤지암천로 333,37.350525,127.346186,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K5:1507:경강선,subway,신둔도예촌역,경강선,경기도 이천시 신둔면 남정로 55,37.315499,127.405251,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K5:1508:경강선,subway,이천역,경강선,경기도 이천시 이섭대천로 1063,37.264222,127.442135,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K5:1509:경강선,subway,부발역,경강선,경기도 이천시 부발읍 신아로 87,37.260411,127.490303,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K5:1510:경강선,subway,세종대왕릉역,경강선,경기도 여주시 능서면 양화로 877,37.293636,127.570764,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K5:1511:경강선,subway,여주역,경강선,경기도 여주시 교동로 80(교동 403-1),37.282881,127.628571,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41K5:1512:경강선,subway,성남역,경강선,경기도 성남시 분당구 백현동 545-1,37.394709,127.11949,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:1271:서해선,subway,능곡역,서해선,경기도 고양시 덕양구 토당로 35(토당동 454-3),37.618741,126.8206,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:1272:서해선,subway,곡산역,서해선,경기도 고양시 일산동구 경의로 160(백석동),37.645729,126.801877,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I41WS:1273:서해선,subway,백마역,서해선,경기도 고양시 일산동구 경의로 318(풍동 482-8),37.658346,126.794401,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I41WS:1274:서해선,subway,풍산역,서해선,경기도 고양시 일산동구 경의로 486(풍동),37.672173,126.786355,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I41WS:1275:서해선,subway,일산역,서해선,경기도 고양시 일산서구 경의로 672,37.682231,126.769521,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:I41WS:1953:서해선,subway,대곡역,서해선,경기도 고양시 덕양구 대주로 107번길 71-81(대장동 420-1),37.631629,126.809802,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:1980:서해선,subway,김포공항역,서해선,서울특별시 강서구 하늘길 지하 77,37.5621179,126.804056,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:1981:서해선,subway,원종역,서해선,경기도 부천시 원종동 404,37.5240628,126.8048386,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:1982:서해선,subway,부천종합운동장역,서해선,경기도 부천시 길주로 지하 502,37.505852,126.797498,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:4804:서해선,subway,소사역,서해선,경기도 부천시 소사구 경인로 363,37.482755,126.7950654,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:4805:서해선,subway,소새울역,서해선,경기도 부천시 소사로 지하 284,37.4685046,126.797228,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:4806:서해선,subway,시흥대야역,서해선,경기도 부천시 소사로 지하 120,37.4504787,126.793142,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:4807:서해선,subway,신천역,서해선,경기도 시흥시 서해안로 지하 1670,37.4391147,126.786835,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:4808:서해선,subway,신현역,서해선,경기도 시승시 신현로 12번길 지하 2-10,37.4091399,126.78788,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:4809:서해선,subway,시흥시청역,서해선,경기도 시흥시 시흥대로 지하 467,37.3814109,126.805946,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:4810:서해선,subway,시흥능곡역,서해선,경기도 시흥시 시흥대로 지하 327,37.3699903,126.808594,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:4811:서해선,subway,달미역,서해선,경기도 안산시 단원구 순환로 지하 160,37.3490003,126.809318,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:4812:서해선,subway,선부역,서해선,경기도 안산시 단원구 선부광장로 34,37.33459,126.81,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:4813:서해선,subway,초지역,서해선,경기도 안산시 단원구 중앙대로 620,37.320083,126.808051,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:4814:서해선,subway,시우역,서해선,경기도 안산시 단원구 동산로 지하 50,37.3130967,126.795503,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I41WS:4815:서해선,subway,원시역,서해선,경기도 안산시 단원구 선단로 지하 70,37.302654,126.7867897,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4401:1401:장항선,subway,봉명역,장항선,충남 천안시 동남구 차돌로 51(봉명동 20-2),36.801578,127.136319,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4401:1402:장항선,subway,쌍용(나사렛대)역,장항선,충청남도 천안시 서북구 쌍용19로 20  _x000D_,36.793745,127.121363,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4401:1403:장항선,subway,아산역,장항선,충남 아산시 배방읍 희망로 90(장재리 325-3),36.792195,127.104384,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4401:1404:장항선,subway,탕정역,장항선,충청남도 아산시 탕정면 매곡중앙6로 11,36.788272,127.084446,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4401:1405:장항선,subway,배방역,장항선,충남 아산시 배방읍 온천대로 1967,36.777541,127.052751,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4401:1407:장항선,subway,온양온천역,장항선,충남 아산시 온천대로 1496(온천동 56-9),36.780419,127.003707,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4401:1408:장항선,subway,신창(순천향대)역,장항선,충남 아산시 신창면 행목로 50,36.769213,126.950129,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:I4401:1728:경부선,subway,천안역,경부선,충남 천안시 동남구 대흥로 239(대흥동 57-1),36.810238,127.146417,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-04-08
+subway:L11SL:S401:수도권 경량도시철도 신림선,subway,샛강,수도권 경량도시철도 신림선,서울특별시 영등포구 의사당대로 지하166 (여의도동),37.517219937,126.929403964,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-09-23
+subway:L11SL:S402:수도권 경량도시철도 신림선,subway,대방,수도권 경량도시철도 신림선,서울특별시 영등포구 여의대방로 300 (신길동),37.512840166,126.925316781,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-09-23
+subway:L11SL:S403:수도권 경량도시철도 신림선,subway,서울지방병무청,수도권 경량도시철도 신림선,서울특별시 동작구 여의대방로 지하218 (대방동),37.50604687,126.922783404,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-09-23
+subway:L11SL:S404:수도권 경량도시철도 신림선,subway,보라매,수도권 경량도시철도 신림선,서울특별시 동작구 상도로 지하2 (대방동),37.500312709,126.920485864,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-09-23
+subway:L11SL:S405:수도권 경량도시철도 신림선,subway,보라매공원,수도권 경량도시철도 신림선,서울특별시 동작구 여의대방로20길 지하11 (신대방동),37.495225405,126.918258811,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-09-23
+subway:L11SL:S406:수도권 경량도시철도 신림선,subway,보라매병원,수도권 경량도시철도 신림선,서울특별시 동작구 보라매로5길 지하24 (신대방동),37.4929607,126.923886,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-09-23
+subway:L11SL:S407:수도권 경량도시철도 신림선,subway,당곡,수도권 경량도시철도 신림선,서울특별시 관악구 보라매로 6 (봉천동),37.490039105,126.927568759,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-09-23
+subway:L11SL:S408:수도권 경량도시철도 신림선,subway,신림,수도권 경량도시철도 신림선,서울특별시 관악구 남부순환로 지하1614 (신림동),37.484890755,126.92960992,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-09-23
+subway:L11SL:S409:수도권 경량도시철도 신림선,subway,서원,수도권 경량도시철도 신림선,서울특별시 관악구 신림로 258 (신림동),37.47827336,126.933228219,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-09-23
+subway:L11SL:S410:수도권 경량도시철도 신림선,subway,서울대벤처타운,수도권 경량도시철도 신림선,서울특별시 관악구 신림로 144 (신림동),37.47204068,126.933976556,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-09-23
+subway:L11SL:S411:수도권 경량도시철도 신림선,subway,관악산,수도권 경량도시철도 신림선,서울특별시 관악구 신림로 23 (신림동),37.46916896,126.944954837,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-09-23
+subway:L11UI:S110:우이신설선,subway,북한산우이,우이신설선,서울특별시 강북구 삼양로 지하 676,37.66284,127.01272,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-05-25
+subway:L11UI:S111:우이신설선,subway,솔밭공원,우이신설선,서울특별시 강북구 삼양로 595,37.65607,127.01326,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-05-25
+subway:L11UI:S112:우이신설선,subway,4.19민주묘지,우이신설선,서울특별시 강북구 삼양로 519,37.64954,127.01371,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-05-25
+subway:L11UI:S113:우이신설선,subway,가오리,우이신설선,서울특별시 강북구 삼양로 426,37.64162,127.01681,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-05-25
+subway:L11UI:S114:우이신설선,subway,화계,우이신설선,서울특별시 강북구 삼양로 341,37.63428,127.0175,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-05-25
+subway:L11UI:S115:우이신설선,subway,삼양,우이신설선,서울특별시 강북구 삼양로 지하 259,37.62706,127.01817,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-05-25
+subway:L11UI:S116:우이신설선,subway,삼양사거리,우이신설선,서울특별시 강북구 삼양로 197,37.62144,127.02049,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-05-25
+subway:L11UI:S117:우이신설선,subway,솔샘,우이신설선,서울특별시 강북구 솔샘로 지하 189,37.62037,127.01357,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-05-25
+subway:L11UI:S118:우이신설선,subway,북한산보국문,우이신설선,서울특별시 성북구 보국문로 지하 88,37.61233,127.00816,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-05-25
+subway:L11UI:S119:우이신설선,subway,정릉,우이신설선,서울특별시 성북구 아리랑로 지하 122,37.60278,127.01345,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-12-08
+subway:L11UI:S120:우이신설선,subway,성신여대입구,우이신설선,서울특별시 성북구 동선동1가 116-1,37.59247,127.01656,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-05-25
+subway:L11UI:S121:우이신설선,subway,보문,우이신설선,서울특별시 성북구 보문동1가 127-6,37.58551,127.01939,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-05-25
+subway:L11UI:S122:우이신설선,subway,신설동,우이신설선,서울특별시 동대문구 신설동 132-259,37.57659,127.023221,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-05-25
+subway:L41E1:Y110:에버라인,subway,기흥(백남준아트센터),에버라인,경기도 용인시 기흥구 중부대로 460,37.27545288,127.1170465,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y111:에버라인,subway,강남대,에버라인,경기도 용인시 기흥구 중부대로 578,37.27017073,127.1260669,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y112:에버라인,subway,지석,에버라인,경기도 용인시 기흥구 어정로 28,37.26973732,127.1363256,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y113:에버라인,subway,어정,에버라인,경기도 용인시 기흥구 어정로 128,37.27495132,127.1437499,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y114:에버라인,subway,동백(용인세브란스),에버라인,경기도 용인시 기흥구 동백죽전대로 314,37.26910138,127.1526906,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y115:에버라인,subway,초당,에버라인,경기도 용인시 기흥구 동백죽전대로 204,37.26080647,127.1594692,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y116:에버라인,subway,삼가,에버라인,경기도 용인시 처인구 중부대로 1098,37.24205993,127.16818,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y117:에버라인,subway,시청·용인대,에버라인,경기도 용인시 처인구 중부대로 1199-1,37.23944203,127.1788851,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y118:에버라인,subway,명지대,에버라인,경기도 용인시 처인구 금학로 241,37.23807629,127.1902913,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y119:에버라인,subway,김량장,에버라인,경기도 용인시 처인구 금학로 315,37.23732377,127.1986109,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y120:에버라인,subway,용인중앙시장(용인예술과학대),에버라인,경기도 용인시 처인구 금학로 409,37.2379113,127.2090526,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y121:에버라인,subway,고진,에버라인,경기도 용인시 처인구 경안천로 141,37.24463834,127.2141836,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y122:에버라인,subway,보평,에버라인,경기도 용인시 처인구 경안천로 313,37.25896427,127.2184808,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y123:에버라인,subway,둔전,에버라인,경기도 용인시 처인구 포곡읍 포곡로 70,37.26721222,127.2136387,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41E1:Y124:에버라인,subway,전대·에버랜드,에버라인,경기도 용인시 처인구 포곡읍 에버랜드로 143,37.28541327,127.219509,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-25
+subway:L41G1:G100:김포도시철도,subway,양촌역,김포도시철도,경기도 김포시 양촌읍 양촌역길 107,37.641639,126.614694,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-05-25
+subway:L41G1:G101:김포도시철도,subway,구래역,김포도시철도,경기도 김포시 김포한강7로 87,37.645354,126.6285,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-05-25
+subway:L41G1:G102:김포도시철도,subway,마산역,김포도시철도,경기도 김포시 김포한강3로 지하 442,37.640606,126.643944,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-05-25
+subway:L41G1:G103:김포도시철도,subway,장기역,김포도시철도,경기도 김포시 김포한강1로 지하 59,37.644028,126.669,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-05-25
+subway:L41G1:G104:김포도시철도,subway,운양역,김포도시철도,경기도 김포시 김포한강1로 지하 235,37.653861,126.683833,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-05-25
+subway:L41G1:G105:김포도시철도,subway,걸포북변역,김포도시철도,경기도 김포시 김포대로 지하 1040,37.631639,126.70575,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-05-25
+subway:L41G1:G106:김포도시철도,subway,사우역,김포도시철도,경기도 김포시 김포대로 지하 852,37.620361,126.719722,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-05-25
+subway:L41G1:G107:김포도시철도,subway,풍무역,김포도시철도,경기도 김포시 김포대로 지하 710,37.612333,126.732583,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-05-25
+subway:L41G1:G108:김포도시철도,subway,고촌역,김포도시철도,경기도 김포시 고촌읍 김포대로 지하 350,37.60125,126.770361,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-05-25
+subway:L41G1:G109:김포도시철도,subway,김포공항역,김포도시철도,서울특별시 강서구 하늘길 지하 77,37.562309,126.801833,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2026-05-25
+subway:L41U1:U110:의정부,subway,발곡,의정부,경기도 의정부시 장곡로 258,37.726983,127.052889,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U111:의정부,subway,회룡,의정부,경기도 의정부시 평화로 363,37.72505255,127.0467864,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U112:의정부,subway,범골,의정부,경기도 의정부시 신흥로 141,37.7287279,127.0437202,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U113:의정부,subway,경전철의정부,의정부,경기도 의정부시 신흥로 237,37.73729974,127.043321,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U114:의정부,subway,의정부시청,의정부,경기도 의정부시 의정로 69,37.73924874,127.034854,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U115:의정부,subway,흥선,의정부,경기도 의정부시 호국로 1197,37.74322487,127.0371765,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U117:의정부,subway,의정부중앙,의정부,경기도 의정부시 호국로 1305,37.74371903,127.0496332,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U118:의정부,subway,동오,의정부,경기도 의정부시 장곡로 471,37.74519123,127.05703,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U119:의정부,subway,새말,의정부,경기도 의정부시 장곡로 551,37.74889941,127.063869,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U120:의정부,subway,경기도청북부청사,의정부,경기도 의정부시 장곡로 615,37.75073213,127.0714795,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U121:의정부,subway,효자,의정부,경기도 의정부시 부용로 159-40,37.75398452,127.0773155,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U122:의정부,subway,곤제,의정부,경기도 의정부시 천보로 173,37.75054343,127.0838651,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U123:의정부,subway,어룡,의정부,경기도 의정부시 충의로 125,37.74272184,127.0852045,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U124:의정부,subway,송산,의정부,경기도 의정부시 충의로 59,37.7371698,127.0872755,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:L41U1:U125:의정부,subway,탑석,의정부,경기도 의정부시 충의로 20,37.73355362,127.0889064,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-09-04
+subway:S1102:0201:2호선,subway,시청,2호선,서울특별시 중구 서소문로 지하127(서소문동),37.563534,126.975271,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0202:2호선,subway,을지로입구,2호선,서울특별시 중구 을지로 지하42(을지로1가),37.565998,126.982569,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0203:2호선,subway,을지로3가,2호선,서울특별시 중구 을지로 지하106(을지로3가),37.566292,126.990873,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0204:2호선,subway,을지로4가,2호선,서울특별시 중구 을지로 지하178(을지로4가),37.566611,126.997622,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0205:2호선,subway,동대문역사문화공원(DDP),2호선,서울특별시 중구 을지로 지하279(을지로7가),37.565609,127.009083,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0206:2호선,subway,신당,2호선,서울특별시 중구 퇴계로 지하431-1(신당동),37.565675,127.0194259,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0207:2호선,subway,상왕십리,2호선,서울특별시 성동구 왕십리로 지하374(하왕십리동),37.564444,127.029322,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0208:2호선,subway,왕십리(성동구청),2호선,서울특별시 성동구 왕십리로 지하300(행당동),37.561289,127.0370615,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0209:2호선,subway,한양대,2호선,서울특별시 성동구 왕십리로 206(행당동),37.555758,127.0436594,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0210:2호선,subway,뚝섬,2호선,서울특별시 성동구 아차산로 18(성수동1가),37.54718,127.047413,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0211:2호선,subway,성수,2호선,서울특별시 성동구 아차산로 100(성수동2가),37.544628,127.055983,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0212:2호선,subway,건대입구,2호선,서울특별시 광진구 아차산로 243(화양동),37.540408,127.069231,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0213:2호선,subway,구의(광진구청),2호선,서울특별시 광진구 아차산로 384-1(구의동),37.537157,127.0862124,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0214:2호선,subway,강변(동서울터미널),2호선,서울특별시 광진구 강변역로 53(구의동),37.535161,127.094684,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0215:2호선,subway,잠실나루,2호선,서울특별시 송파구 오금로 20(신천동),37.520688,127.103836,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0216:2호선,subway,잠실(송파구청),2호선,서울특별시 송파구 올림픽로 지하265(신천동),37.513305,127.100129,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0217:2호선,subway,잠실새내,2호선,서울특별시 송파구 올림픽로 지하140(잠실동),37.511653,127.086224,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0218:2호선,subway,종합운동장,2호선,서울특별시 송파구 올림픽로 지하23(잠실동),37.511128,127.073841,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0219:2호선,subway,삼성(무역센터),2호선,서울특별시 강남구 테헤란로 지하538(삼성동),37.508827,127.063203,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0220:2호선,subway,선릉,2호선,서울특별시 강남구 테헤란로 지하340(삼성동),37.504257,127.048174,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0221:2호선,subway,역삼,2호선,서울특별시 강남구 테헤란로 지하156(역삼동),37.500658,127.03643,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0222:2호선,subway,강남,2호선,서울특별시 강남구 강남대로 지하396(역삼동),37.49805,127.02795,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0223:2호선,subway,교대(법원·검찰청),2호선,서울특별시 서초구 서초대로 지하294(서초동),37.493957,127.014431,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0224:2호선,subway,서초,2호선,서울특별시 서초구 서초대로 지하233(서초동),37.49191,127.007685,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0225:2호선,subway,방배,2호선,서울특별시 서초구 방배로 지하80(방배동),37.481469,126.997627,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0226:2호선,subway,사당,2호선,서울특별시 동작구 남부순환로 지하2089(사당동),37.476536,126.981631,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0227:2호선,subway,낙성대(강감찬),2호선,서울특별시 관악구 남부순환로 지하1928(봉천동),37.47713,126.963583,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0228:2호선,subway,서울대입구(관악구청),2호선,서울특별시 관악구 남부순환로 지하1822(봉천동),37.481233,126.952745,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0229:2호선,subway,봉천,2호선,서울특별시 관악구 남부순환로 지하1721(봉천동),37.482416,126.941696,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0230:2호선,subway,신림,2호선,서울특별시 관악구 남부순환로 지하1614(신림동),37.484216,126.929573,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0231:2호선,subway,신대방,2호선,서울특별시 동작구 대림로 2(신대방동),37.487604,126.913479,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0232:2호선,subway,구로디지털단지,2호선,서울특별시 구로구 도림천로 477(구로동),37.4852931,126.901456,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0233:2호선,subway,대림(구로구청),2호선,서울특별시 구로구 도림천로 351(구로동),37.4932826,126.8949793,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0234:2호선,subway,신도림,2호선,서울특별시 구로구 새말로 지하 117-21(신도림동),37.508815,126.891222,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0235:2호선,subway,문래,2호선,서울특별시 영등포구 당산로 지하28(문래동3가),37.517993,126.894766,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0236:2호선,subway,영등포구청,2호선,서울특별시 영등포구 당산로 지하121(당산동3가),37.525766,126.896627,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0237:2호선,subway,당산,2호선,서울특별시 영등포구 당산로 229(당산동6가),37.534807,126.902611,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0238:2호선,subway,합정,2호선,서울특별시 마포구 양화로 지하55(서교동),37.550025,126.914557,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0239:2호선,subway,홍대입구,2호선,서울특별시 마포구 양화로 지하160(동교동),37.556748,126.923643,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0240:2호선,subway,신촌(지하),2호선,서울특별시 마포구 신촌로 지하90(노고산동),37.555153,126.93689,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0241:2호선,subway,이대,2호선,서울특별시 마포구 신촌로 지하180(염리동),37.556734,126.945897,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0242:2호선,subway,아현,2호선,서울특별시 마포구 신촌로 지하270(아현동),37.557407,126.956079,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1102:0243:2호선,subway,충정로(경기대입구),2호선,서울특별시 서대문구 서소문로 지하17(충정로3가),37.559742,126.964455,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0510:5호선,subway,방화,5호선,서울특별시 강서구 금낭화로 지하132(방화동),37.577669,126.812822,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0511:5호선,subway,개화산,5호선,서울특별시 강서구 양천로 22(방화동),37.572458,126.806838,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0512:5호선,subway,김포공항,5호선,서울특별시 강서구 하늘길 지하77(방화동),37.56217,126.801273,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0513:5호선,subway,송정,5호선,서울특별시 강서구 공항대로 지하33(공항동),37.561201,126.812052,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0514:5호선,subway,마곡,5호선,서울특별시 강서구 공항대로 지하163(마곡동),37.55865,126.837693,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0515:5호선,subway,발산,5호선,서울특별시 강서구 공항대로 지하267(마곡동),37.558692,126.837633,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0516:5호선,subway,우장산,5호선,서울특별시 강서구 강서로 지하262(화곡동),37.548864,126.83633,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0517:5호선,subway,화곡,5호선,서울특별시 강서구 화곡로 지하168(화곡동),37.541585,126.840436,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0518:5호선,subway,까치산,5호선,서울특별시 강서구 강서로 지하54(화곡동),37.5322,126.84645,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0519:5호선,subway,신정(은행정),5호선,서울특별시 양천구 오목로 지하179(신정동),37.525001,126.856176,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0520:5호선,subway,목동,5호선,서울특별시 양천구 오목로 지하245(목동),37.526088,126.864296,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0521:5호선,subway,오목교(목동운동장앞),5호선,서울특별시 양천구 오목로 지하342(목동),37.524557,126.875049,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0522:5호선,subway,양평,5호선,서울특별시 영등포구 양산로 지하21(양평동2가),37.525614,126.886177,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0523:5호선,subway,영등포구청,5호선,서울특별시 영등포구 양산로 지하116(당산동3가),37.524209,126.895022,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0524:5호선,subway,영등포시장,5호선,서울특별시 영등포구 양산로 지하200(영등포동5가),37.52276,126.905143,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0525:5호선,subway,신길,5호선,서울특별시 영등포구 경인로114가길 지하9(영등포동1가),37.51763,126.914886,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0526:5호선,subway,여의도,5호선,서울특별시 영등포구 여의나루로 지하40(여의도동),37.521678,126.924318,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0527:5호선,subway,여의나루,5호선,서울특별시 영등포구 여의동로 지하343(여의도동),37.527045,126.932807,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0528:5호선,subway,마포,5호선,서울특별시 마포구 마포대로 지하33(도화동),37.539718,126.946043,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0529:5호선,subway,공덕,5호선,서울특별시 마포구 마포대로 지하100(공덕동),37.544005,126.951058,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0530:5호선,subway,애오개,5호선,서울특별시 마포구 마포대로 지하210(아현동),37.553592,126.956733,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0531:5호선,subway,충정로(경기대입구),5호선,서울특별시 서대문구 충정로 지하 28-1(충정로3가),37.560061,126.962783,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0532:5호선,subway,서대문,5호선,서울특별시 종로구 통일로 지하126(평동),37.565812,126.966639,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0533:5호선,subway,광화문(세종문화회관),5호선,서울특별시 종로구 세종대로 지하172(세종로),37.571645,126.976568,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0534:5호선,subway,종로3가(탑골공원),5호선,서울특별시 종로구 돈화문로11길 지하 26(돈의동),37.572546,126.990447,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0535:5호선,subway,을지로4가,5호선,서울특별시 중구 창경궁로 지하51(주교동),37.56728,126.998127,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0536:5호선,subway,동대문역사문화공원(DDP),5호선,서울특별시 중구 마른내로 지하162(광희동1가),37.564682,127.00533,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0537:5호선,subway,청구,5호선,서울특별시 중구 청구로 지하77(신당동),37.560237,127.01379,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0538:5호선,subway,신금호,5호선,서울특별시 성동구 금호로 지하154(금호동2가),37.554504,127.020403,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0539:5호선,subway,행당,5호선,서울특별시 성동구 행당로 지하89(행당동),37.557297,127.029482,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0540:5호선,subway,왕십리(성동구청),5호선,서울특별시 성동구 왕십리로 지하300(행당동),37.56197,127.037264,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0541:5호선,subway,마장,5호선,서울특별시 성동구 마장로 지하296(마장동),37.566066,127.042921,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0542:5호선,subway,답십리,5호선,서울특별시 성동구 천호대로 지하300(용답동),37.566833,127.05266,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0543:5호선,subway,장한평,5호선,서울특별시 동대문구 천호대로 지하405(장안동),37.561438,127.064601,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0544:5호선,subway,군자(능동),5호선,서울특별시 광진구 천호대로 지하550(능동),37.557102,127.079559,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0545:5호선,subway,아차산(어린이대공원후문),5호선,서울특별시 광진구 천호대로 지하657(능동),37.552005,127.089609,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0546:5호선,subway,광나루(장신대),5호선,서울특별시 광진구 아차산로 지하571(광장동),37.545301,127.103478,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0547:5호선,subway,천호(풍납토성),5호선,서울특별시 강동구 천호대로 지하997(천호동),37.538566,127.123539,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0548:5호선,subway,강동,5호선,서울특별시 강동구 천호대로 지하1097(천호동),37.53581,127.13249,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0549:5호선,subway,길동,5호선,서울특별시 강동구 양재대로 지하1480(길동),37.538022,127.140085,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0550:5호선,subway,굽은다리(강동구민회관앞),5호선,서울특별시 강동구 양재대로 지하1572(명일동),37.545442,127.142844,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0551:5호선,subway,명일,5호선,서울특별시 강동구 양재대로 지하1632(명일동),37.551317,127.144002,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0552:5호선,subway,고덕,5호선,서울특별시 강동구 고덕로 지하253(고덕동),37.555002,127.154214,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0553:5호선,subway,상일동,5호선,서울특별시 강동구 고덕로 지하359(상일동),37.556714,127.166381,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0554:5호선,subway,강일,5호선,서울특별시 강동구 고덕로 지하456(강일동),37.557521,127.176018,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0555:5호선,subway,미사,5호선,경기도 하남시 미사강변동로 지하90(망월동),37.56309,127.192954,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0556:5호선,subway,하남풍산,5호선,경기도 하남시 덕풍서로 지하50(덕풍동),37.552201,127.203897,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0557:5호선,subway,하남시청(덕풍∙신장),5호선,경기도 하남시 하남대로 지하820(덕풍동),37.541723,127.206901,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:0558:5호선,subway,하남검단산,5호선,경기도 하남시 대청로 지하100(창우동),37.539729,127.223427,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:P549:5호선,subway,둔촌동,5호선,서울특별시 강동구 양재대로 지하1369(둔촌동),37.527787,127.136219,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:P550:5호선,subway,올림픽공원(한국체대),5호선,서울특별시 송파구 양재대로 지하1233(방이동),37.516217,127.130957,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:P551:5호선,subway,방이,5호선,서울특별시 송파구 양재대로 지하1127(방이동),37.508752,127.126054,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:P552:5호선,subway,오금,5호선,서울특별시 송파구 오금로 지하321(오금동),37.502228,127.127701,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:P553:5호선,subway,개롱,5호선,서울특별시 송파구 오금로 지하402(가락동),37.498097,127.134817,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:P554:5호선,subway,거여,5호선,서울특별시 송파구 오금로 지하499(거여동),37.493208,127.143983,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1105:P555:5호선,subway,마천,5호선,서울특별시 송파구 마천로57길 지하7(마천동),37.494972,127.152784,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0610:6호선,subway,응암,6호선,서울특별시 은평구 증산로 지하477(신사동),37.59859,126.915583,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0611:6호선,subway,역촌,6호선,서울특별시 은평구 서오릉로 지하63(녹번동),37.60605,126.922764,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0612:6호선,subway,불광,6호선,서울특별시 은평구 통일로 지하723-1(대조동),37.610919,126.929504,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0613:6호선,subway,독바위,6호선,서울특별시 은평구 불광로 지하129-1(불광동),37.618413,126.933035,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0614:6호선,subway,연신내,6호선,서울특별시 은평구 통일로 지하849(갈현동),37.618483,126.920403,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0615:6호선,subway,구산,6호선,서울특별시 은평구 연서로 지하137-1(구산동),37.611196,126.9172519,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0616:6호선,subway,새절(신사),6호선,서울특별시 은평구 증산로 지하400(신사동),37.591148,126.913613,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0617:6호선,subway,증산(명지대앞),6호선,서울특별시 은평구 증산로 지하306(증산동),37.583989,126.909785,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0618:6호선,subway,디지털미디어시티,6호선,서울특별시 은평구 수색로 지하175(증산동),37.5760805,126.901343,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0619:6호선,subway,월드컵경기장(성산),6호선,서울특별시 마포구 월드컵로 지하240(성산동),37.569439,126.899077,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0620:6호선,subway,마포구청,6호선,서울특별시 마포구 월드컵로 지하190(성산동),37.563529,126.903356,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0621:6호선,subway,망원,6호선,서울특별시 마포구 월드컵로 지하77(망원동),37.556031,126.910129,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0622:6호선,subway,합정,6호선,서울특별시 마포구 양화로 지하45(합정동),37.549033,126.913546,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0623:6호선,subway,상수,6호선,서울특별시 마포구 독막로 지하85(상수동),37.547704,126.92292,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0624:6호선,subway,광흥창(서강),6호선,서울특별시 마포구 독막로 지하165(창전동),37.547464,126.931971,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0625:6호선,subway,대흥(서강대앞),6호선,서울특별시 마포구 대흥로 지하85(대흥동),37.547732,126.942214,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0626:6호선,subway,공덕,6호선,서울특별시 마포구 백범로 지하200(공덕동),37.543592,126.951664,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0627:6호선,subway,효창공원앞,6호선,서울특별시 용산구 백범로 지하287(효창동),37.539279,126.961348,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0628:6호선,subway,삼각지(전쟁기념관),6호선,서울특별시 용산구 한강대로 지하185(한강로1가),37.535563,126.973996,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0629:6호선,subway,녹사평(용산구청),6호선,서울특별시 용산구 녹사평대로 지하195(용산동4가),37.53469,126.98665,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0630:6호선,subway,이태원,6호선,서울특별시 용산구 이태원로 지하177(이태원동),37.534485,126.994369,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0631:6호선,subway,한강진,6호선,서울특별시 용산구 이태원로 지하287(한남동),37.53956,127.001729,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0632:6호선,subway,버티고개,6호선,서울특별시 중구 다산로 지하38(신당동),37.547933,127.006948,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0633:6호선,subway,약수,6호선,서울특별시 중구 다산로 지하115(신당동),37.554087,127.010237,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0634:6호선,subway,청구,6호선,서울특별시 중구 청구로 지하77(신당동),37.560221,127.013776,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0635:6호선,subway,신당,6호선,서울특별시 중구 다산로 지하260(흥인동),37.566174,127.016158,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0636:6호선,subway,동묘앞,6호선,서울특별시 종로구 지봉로 지하24(숭인동),37.572275,127.015666,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0637:6호선,subway,창신,6호선,서울특별시 종로구 지봉로 지하112(창신동),37.579772,127.015246,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0638:6호선,subway,보문,6호선,서울특별시 성북구 보문로 지하116(보문동1가),37.585426,127.019722,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0639:6호선,subway,안암(고대병원앞),6호선,서울특별시 성북구 고려대로 지하89(안암동5가),37.586261,127.02903,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0640:6호선,subway,고려대(종암),6호선,서울특별시 성북구 종암로 지하1(종암동),37.59034,127.03626,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0641:6호선,subway,월곡(동덕여대),6호선,서울특별시 성북구 월곡로 지하107(하월곡동),37.60192,127.041492,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0642:6호선,subway,상월곡(한국과학기술연구원),6호선,서울특별시 성북구 화랑로 지하157(상월곡동),37.606392,127.048509,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0643:6호선,subway,돌곶이,6호선,서울특별시 성북구 화랑로 지하243(석관동),37.610522,127.056419,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0644:6호선,subway,석계,6호선,서울특별시 노원구 화랑로 지하 347-1(월계동) ,37.614937,127.065922,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0645:6호선,subway,태릉입구,6호선,서울특별시 노원구 동일로 지하 992-1(공릉동),37.617319,127.074741,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0646:6호선,subway,화랑대(서울여대입구),6호선,서울특별시 노원구 화랑로 지하510(공릉동),37.619875,127.084106,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0647:6호선,subway,봉화산(서울의료원),6호선,서울특별시 중랑구 신내로 지하232(신내동),37.617429,127.0912326,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1106:0648:6호선,subway,신내,6호선,서울특별시 중랑구 용마산로136길 33 신내차량기지,37.612571,127.104326,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0709:7호선,subway,장암,7호선,경기도 의정부시 동일로 121(장암동),37.70015,127.053126,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0710:7호선,subway,도봉산,7호선,서울특별시 도봉구 도봉로 964-40(도봉동),37.689131,127.046548,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0711:7호선,subway,수락산,7호선,서울특별시 노원구 동일로 지하1662(상계동),37.677804,127.055314,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0712:7호선,subway,마들,7호선,서울특별시 노원구 동일로 지하1530-1(상계동),37.664985,127.057701,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0713:7호선,subway,노원,7호선,서울특별시 노원구 동일로 지하1409(상계동),37.654478,127.060555,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0714:7호선,subway,중계,7호선,서울특별시 노원구 동일로 지하1308-1(중계동),37.645052,127.064084,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0715:7호선,subway,하계,7호선,서울특별시 노원구 동일로 지하1196(하계동),37.636363,127.067999,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0716:7호선,subway,공릉(서울과학기술대),7호선,서울특별시 노원구 동일로 지하1074(공릉동),37.625642,127.072969,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0717:7호선,subway,태릉입구,7호선,서울특별시 노원구 동일로 지하 992-1(공릉동),37.618519,127.075361,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0718:7호선,subway,먹골,7호선,서울특별시 중랑구 동일로 지하901(묵동),37.610638,127.077719,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0719:7호선,subway,중화,7호선,서울특별시 중랑구 동일로 지하797(중화동),37.602604,127.079254,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0720:7호선,subway,상봉,7호선,서울특별시 중랑구 망우로 297(상봉동),37.595673,127.085708,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0721:7호선,subway,면목,7호선,서울특별시 중랑구 면목로 지하407(면목동) ,37.588671,127.087503,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0722:7호선,subway,사가정,7호선,서울특별시 중랑구 사가정로 지하393(면목동),37.580912,127.088502,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0723:7호선,subway,용마산(용마폭포공원),7호선,서울특별시 중랑구 용마산로 지하227(면목동),37.573752,127.086802,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0724:7호선,subway,중곡,7호선,서울특별시 광진구 능동로 지하417(중곡동),37.565877,127.084291,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0725:7호선,subway,군자(능동),7호선,서울특별시 광진구 천호대로 지하550(능동),37.557151,127.079484,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0726:7호선,subway,어린이대공원(세종대),7호선,서울특별시 광진구 능동로 지하210(화양동),37.547962,127.07465,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0727:7호선,subway,건대입구,7호선,서울특별시 광진구 능동로 지하110(화양동),37.540882,127.071103,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0728:7호선,subway,자양(뚝섬한강공원),7호선,서울특별시 광진구 능동로 10(자양동),37.531558,127.066714,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0729:7호선,subway,청담,7호선,서울특별시 강남구 학동로 지하508(청담동),37.519097,127.051851,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0730:7호선,subway,강남구청,7호선,서울특별시 강남구 학동로 지하346(삼성동),37.517185,127.04122,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0731:7호선,subway,학동,7호선,서울특별시 강남구 학동로 지하180(논현동),37.514262,127.031738,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0732:7호선,subway,논현,7호선,서울특별시 강남구 학동로 지하102(논현동),37.511108,127.021385,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0733:7호선,subway,반포,7호선,서울특별시 서초구 신반포로 지하241(잠원동),37.508171,127.011717,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0734:7호선,subway,고속터미널,7호선,서울특별시 서초구 신반포로 지하188(반포동),37.503387,127.005055,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0735:7호선,subway,내방,7호선,서울특별시 서초구 서초대로 지하103(방배동),37.48764,126.993541,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0736:7호선,subway,이수,7호선,서울특별시 동작구 사당로 지하310(사당동),37.485258,126.981766,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-12-31
+subway:S1107:0737:7호선,subway,남성,7호선,서울특별시 동작구 사당로 지하218(사당동),37.484688,126.971108,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0738:7호선,subway,숭실대입구(살피재),7호선,서울특별시 동작구 상도로 지하378(상도동),37.496258,126.953649,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0739:7호선,subway,상도,7호선,서울특별시 동작구 상도로 지하272(상도1동),37.50279,126.947949,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0740:7호선,subway,장승배기,7호선,서울특별시 동작구 상도로 지하188(상도동) ,37.504845,126.939025,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0741:7호선,subway,신대방삼거리,7호선,서울특별시 동작구 상도로 지하76(대방동),37.499717,126.928218,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0742:7호선,subway,보라매,7호선,서울특별시 동작구 상도로 지하2(대방동),37.499916,126.920112,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0743:7호선,subway,신풍,7호선,서울특별시 영등포구 신풍로 지하27(신길동),37.500107,126.909806,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0744:7호선,subway,대림(구로구청),7호선,서울특별시 영등포구 도림로 지하137(대림동),37.492984,126.896997,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0745:7호선,subway,남구로,7호선,서울특별시 구로구 도림로 지하7(구로동) ,37.486181,126.887372,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0746:7호선,subway,가산디지털단지,7호선,서울특별시 금천구 벚꽃로 309(가산동),37.480376,126.882704,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0747:7호선,subway,철산,7호선,경기도 광명시 철산로 지하13(철산동),37.47616,126.868217,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0748:7호선,subway,광명사거리,7호선,경기도 광명시 오리로 지하980(광명동),37.47927,126.854854,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0749:7호선,subway,천왕,7호선,서울특별시 구로구 오리로 지하1154(천왕동),37.486699,126.838684,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:0750:7호선,subway,온수(성공회대입구),7호선,서울특별시 구로구 경인로3길 지하64(온수동),37.492059,126.823294,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1107:3753:도시철도 7호선,subway,까치울,도시철도 7호선,경기도 부천시 원미구 길주로 지하 626 (춘의동),37.506236,126.81095,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S1107:3754:도시철도 7호선,subway,부천종합운동장,도시철도 7호선,경기도 부천시 원미구 길주로 지하 502 (춘의동),37.505381,126.79735,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S1107:3755:도시철도 7호선,subway,춘의,도시철도 7호선,경기도 부천시 원미구 길주로 지하 406 (춘의동),37.50365,126.787069,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S1107:3756:도시철도 7호선,subway,신중동,도시철도 7호선,경기도 부천시 원미구 길주로 지하 314 (중동),37.503081,126.776161,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S1107:3757:도시철도 7호선,subway,부천시청,도시철도 7호선,경기도 부천시 원미구 길주로 지하 202 (중동),37.504611,126.763561,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S1107:3758:도시철도 7호선,subway,상동,도시철도 7호선,경기도 부천시 원미구 길주로 지하 104 (상동),37.505769,126.753081,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S1107:3759:도시철도 7호선,subway,삼산체육관,도시철도 7호선,인천광역시 부평구 길주로 지하 713 (삼산동),37.506431,126.742081,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S1107:3760:도시철도 7호선,subway,굴포천,도시철도 7호선,인천광역시 부평구 길주로 지하 623 (삼산동),37.50695,126.731481,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S1107:3761:도시철도 7호선,subway,부평구청,도시철도 7호선,인천광역시 부평구 길주로 지하 527 (갈산동),37.507523,126.721356,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S1107:3762:도시철도 7호선,subway,산곡,도시철도 7호선,인천광역시 부평구 길주로 지하 379 (산곡동),37.508547,126.70351,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S1107:3763:도시철도 7호선,subway,석남(거북시장),도시철도 7호선,인천광역시 서구 길주로 지하 120 (석남동),37.506208,126.676213,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S1108:0809:8호선,subway,암사역사공원,8호선,서울시 강동구 아리수로 27번길 2,37.557167,127.137556,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0810:8호선,subway,암사,8호선,서울특별시 강동구 올림픽로 지하776(암사동),37.550127,127.127521,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0811:8호선,subway,천호(풍납토성),8호선,서울특별시 강동구 천호대로 지하997(천호동),37.53792,127.123179,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0812:8호선,subway,강동구청,8호선,서울특별시 강동구 올림픽로 지하550(성내동),37.530348,127.120461,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0813:8호선,subway,몽촌토성(평화의문),8호선,서울특별시 송파구 올림픽로 지하383(신천동),37.517692,127.11274,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0814:8호선,subway,잠실(송파구청),8호선,서울특별시 송파구 올림픽로 305(신천동),37.514649,127.104267,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0815:8호선,subway,석촌,8호선,서울특별시 송파구 송파대로 지하439(석촌동),37.505396,127.106995,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0816:8호선,subway,송파,8호선,서울특별시 송파구 송파대로 지하354(가락동),37.49978,127.11212,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0817:8호선,subway,가락시장,8호선,서울특별시 송파구 송파대로 지하257(가락동),37.493004,127.118279,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0818:8호선,subway,문정,8호선,서울특별시 송파구 송파대로 지하179(문정동),37.485931,127.122473,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0819:8호선,subway,장지,8호선,서울특별시 송파구 송파대로 지하82(장지동),37.478609,127.126229,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0820:8호선,subway,복정,8호선,서울특별시 송파구 송파대로 지하6(장지동),37.471016,127.126746,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0821:8호선,subway,남위례,8호선,경기도 성남시 수정구 공원로 601(복정동),37.462839,127.139047,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0822:8호선,subway,산성,8호선,경기도 성남시 수정구 수정로 지하365(신흥동),37.456886,127.149927,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0823:8호선,subway,남한산성입구(성남법원·검찰청),8호선,경기도 성남시 수정구 산성대로 지하445(단대동),37.451568,127.159845,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0824:8호선,subway,단대오거리,8호선,경기도 성남시 수정구 산성대로 지하365(신흥동),37.445057,127.156735,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0825:8호선,subway,신흥,8호선,경기도 성남시 수정구 산성대로 지하280(신흥동),37.440952,127.14759,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0826:8호선,subway,수진,8호선,경기도 성남시 수정구 산성대로 지하200(수진동),37.437575,127.140936,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:0827:8호선,subway,모란,8호선,경기도 성남시 수정구 산성대로 지하100(수진동),37.433988,127.129921,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1108:806:8호선,subway,동구릉,8호선,인창동 679-8 일원(구리도매시장),37.610556,127.135056,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-08-12
+subway:S1108:807:8호선,subway,구리(구리전통시장),8호선,인창동 675-1 일원(구리역공원),37.60256,127.14073,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-08-12
+subway:S1108:808:8호선,subway,장자호수공원,8호선,수택동 870-3 일원(장자2사거리),37.587222,127.13793,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-08-12
+subway:S1109:4101:서울 도시철도 9호선,subway,개화,서울 도시철도 9호선,서울특별시 강서구 개화동로8길 19,37.578591,126.797833,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4102:서울 도시철도 9호선,subway,김포공항,서울 도시철도 9호선,서울특별시 강서구 하늘길 지하77,37.562056,126.801633,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-08-31
+subway:S1109:4103:서울 도시철도 9호선,subway,공항시장,서울 도시철도 9호선,서울특별시 강서구 방화동로 지하30,37.563726,126.810678,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4104:서울 도시철도 9호선,subway,신방화,서울 도시철도 9호선,서울특별시 강서구 방화대로 지하301,37.5675,126.816667,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4105:서울 도시철도 9호선,subway,마곡나루(서울식물원),서울 도시철도 9호선,서울특별시 강서구 마곡중앙5로 지하2,37.566717,126.8276071,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-03-31
+subway:S1109:4106:서울 도시철도 9호선,subway,양천향교,서울 도시철도 9호선,서울특별시 강서구 양천로 지하341,37.568333,126.841389,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4107:서울 도시철도 9호선,subway,가양,서울 도시철도 9호선,서울특별시 강서구 양천로 지하485,37.561111,126.855078,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4108:서울 도시철도 9호선,subway,증미,서울 도시철도 9호선,서울특별시 강서구 양천로 지하560,37.55785,126.861067,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4109:서울 도시철도 9호선,subway,등촌,서울 도시철도 9호선,서울특별시 강서구 공항대로 지하529,37.551111,126.864722,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4110:서울 도시철도 9호선,subway,염창,서울 도시철도 9호선,서울특별시 강서구 공항대로 지하631,37.546944,126.874722,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4111:서울 도시철도 9호선,subway,신목동,서울 도시철도 9호선,서울특별시 양천구 목동중앙로 지하217,37.544167,126.883056,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4112:서울 도시철도 9호선,subway,선유도,서울 도시철도 9호선,서울특별시 영등포구 양평로 지하124,37.537778,126.893889,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4113:서울 도시철도 9호선,subway,당산,서울 도시철도 9호선,서울특별시 영등포구 양평로 지하40,37.533844,126.902222,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-09-30
+subway:S1109:4114:서울 도시철도 9호선,subway,국회의사당,서울 도시철도 9호선,서울특별시 영등포구 국회대로 지하758,37.528105,126.917874,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4115:서울 도시철도 9호선,subway,여의도,서울 도시철도 9호선,서울특별시 영등포구 의사당대로 지하101 (여의도동),37.521744,126.924167,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4116:서울 도시철도 9호선,subway,샛강,서울 도시철도 9호선,서울특별시 영등포구 의사당대로 지하166,37.5173,126.9284,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-08-31
+subway:S1109:4117:서울 도시철도 9호선,subway,노량진,서울 도시철도 9호선,서울특별시 동작구 노량진로 지하130,37.513667,126.940917,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4118:서울 도시철도 9호선,subway,노들,서울 도시철도 9호선,서울특별시 동작구 노량진로 지하238 (본동),37.512726,126.953096,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-08-31
+subway:S1109:4119:서울 도시철도 9호선,subway,흑석(중앙대입구),서울 도시철도 9호선,서울특별시 동작구 현충로 지하90 (흑석동),37.508889,126.963611,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-05-31
+subway:S1109:4120:서울 도시철도 9호선,subway,동작(현충원),서울 도시철도 9호선,서울특별시 동작구 현충로 지하220 (동작동),37.502878,126.978278,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-05-31
+subway:S1109:4121:서울 도시철도 9호선,subway,구반포,서울 도시철도 9호선,서울특별시 서초구 신반포로 지하17,37.501389,126.987222,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4122:서울 도시철도 9호선,subway,신반포,서울 도시철도 9호선,서울특별시 서초구 신반포로 지하105,37.5035033,126.996044,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4123:서울 도시철도 9호선,subway,고속터미널,서울 도시철도 9호선,서울특별시 서초구 신반포로 지하188,37.505933,127.004044,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-08-31
+subway:S1109:4124:서울 도시철도 9호선,subway,사평,서울 도시철도 9호선,서울특별시 서초구 사평대로 지하285,37.504161,127.015219,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4125:서울 도시철도 9호선,subway,신논현,서울 도시철도 9호선,서울특별시 강남구 봉은사로 지하102,37.504444,127.024417,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-02-29
+subway:S1109:4126:수도권  도시철도 9호선,subway,언주,수도권  도시철도 9호선,서울특별시 강남구 봉은사로 201,37.507287,127.033868,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,
+subway:S1109:4127:수도권  도시철도 9호선,subway,선정릉,수도권  도시철도 9호선,서울특별시 강남구 선릉로 580,37.51028,127.0437593,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,
+subway:S1109:4128:수도권  도시철도 9호선,subway,삼성중앙,수도권  도시철도 9호선,서울특별시 강남구 봉은사로 501,37.513011,127.053282,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,
+subway:S1109:4129:수도권  도시철도 9호선,subway,봉은사,수도권  도시철도 9호선,서울특별시 강남구 봉은사로 601,37.514219,127.060245,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,
+subway:S1109:4130:수도권  도시철도 9호선,subway,종합운동장,수도권  도시철도 9호선,서울특별시 송파구 올림픽로 23,37.511156,127.076917,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,
+subway:S1109:4131:수도권  도시철도 9호선,subway,삼전,수도권  도시철도 9호선,서울특별시 송파구 백제고분로 지하 187,37.504531,127.087211,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,
+subway:S1109:4132:수도권  도시철도 9호선,subway,석촌고분,수도권  도시철도 9호선,서울특별시 송파구 삼학사로 지하 53 ,37.502439,127.096611,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,
+subway:S1109:4133:수도권  도시철도 9호선,subway,석촌,수도권  도시철도 9호선,서울특별시 송파구 석촌동 209,37.505078,127.106944,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,
+subway:S1109:4134:수도권  도시철도 9호선,subway,송파나루,수도권  도시철도 9호선,서울특별시 송파구 백제고분로 지하 446,37.51055,127.112451,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,
+subway:S1109:4135:수도권  도시철도 9호선,subway,한성백제,수도권  도시철도 9호선,서울특별시 송파구 위례성대로 지하 51,37.516369,127.116211,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,
+subway:S1109:4136:수도권  도시철도 9호선,subway,올림픽공원(한국체대),수도권  도시철도 9호선,서울특별시 송파구 양재대로 지하 1233,37.516111,127.130333,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,
+subway:S1109:4137:수도권  도시철도 9호선,subway,둔촌오륜,수도권  도시철도 9호선,서울특별시 강동구 강동대로 지하 327,37.519339,127.138619,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,
+subway:S1109:4138:수도권  도시철도 9호선,subway,중앙보훈병원,수도권  도시철도 9호선,서울특별시 강동구 명일로 지하 117,37.528807,127.148488,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,
+subway:S1121:2111:2호선,subway,용답,2호선,서울특별시 성동구 용답길 86(용답동),37.562066,127.05087863,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1121:2112:2호선,subway,신답,2호선,서울특별시 성동구 천호대로 232(용답동),37.569847,127.047048,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1121:2113:2호선,subway,용두(동대문구청),2호선,서울특별시 동대문구 천호대로 지하129(용두동),37.574012,127.03811,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1121:2114:2호선,subway,신설동,2호선,서울특별시 동대문구 왕산로 지하 1(신설동),37.574653,127.025158,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1122:2341:2호선,subway,도림천,2호선,서울특별시 구로구 경인로67길 160(신도림동),37.5145589,126.882586,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1122:2342:2호선,subway,양천구청,2호선,서울특별시 양천구 목동로3길 지하33(신정동),37.5123294,126.865593,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S1122:2343:2호선,subway,신정네거리,2호선,서울특별시 양천구 중앙로 지하261(신정동),37.520218,126.852849,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-12-31
+subway:S2801:3107:인천지하철 1호선,subway,검단호수공원,인천지하철 1호선,인천광역시 서구 불로동 608-16,37.6025,126.688056,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-06-30
+subway:S2801:3108:인천지하철 1호선,subway,신검단중앙,인천지하철 1호선,인천광역시 서구 원당로652,37.6026,126.698611,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-06-30
+subway:S2801:3109:인천지하철 1호선,subway,"아라(북부법원, 검찰청)",인천지하철 1호선,인천광역시 서구 당하동 1238,37.592222,126.713333,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2025-06-30
+subway:S2801:3110:인천지하철 1호선,subway,계양,인천지하철 1호선,인천광역시 계양구 다남로 24,37.571539,126.736319,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3111:인천지하철 1호선,subway,귤현,인천지하철 1호선,인천광역시 계양구 장제로 1136,37.566362,126.742498,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3112:인천지하철 1호선,subway,박촌,인천지하철 1호선,인천광역시 계양구 장제로 992,37.553525,126.744946,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3113:인천지하철 1호선,subway,임학,인천지하철 1호선,인천광역시 계양구 장제로 875,37.545058,126.738642,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3114:인천지하철 1호선,subway,계산,인천지하철 1호선,인천광역시 계양구 경명대로 1089,37.543243,126.728436,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3115:인천지하철 1호선,subway,경인교대입구,인천지하철 1호선,인천광역시 계양구 계양대로 162,37.538272,126.722603,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3116:인천지하철 1호선,subway,작전,인천지하철 1호선,인천광역시 계양구 게양대로 73,37.530271,126.722548,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3117:인천지하철 1호선,subway,갈산,인천지하철 1호선,인천광역시 부평구 부평대로 286,37.517124,126.721566,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3118:인천지하철 1호선,subway,부평구청,인천지하철 1호선,인천광역시 부평구 부평대로 189,37.508768,126.720547,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3119:인천지하철 1호선,subway,부평시장,인천지하철 1호선,인천광역시 부평구 부평대로 69,37.498495,126.722282,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3120:인천지하철 1호선,subway,부평,인천지하철 1호선,인천광역시 부평구 광장로 15,37.490541,126.723437,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3121:인천지하철 1호선,subway,동수,인천지하철 1호선,인천광역시 부평구 경인로 877,37.485409,126.718464,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3122:인천지하철 1호선,subway,부평삼거리,인천지하철 1호선,인천광역시 부평구 경인로 765,37.478267,126.710494,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3123:인천지하철 1호선,subway,간석오거리,인천지하철 1호선,인천광역시 남동구 경인로 674,37.466921,126.707861,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3124:인천지하철 1호선,subway,인천시청,인천지하철 1호선,인천광역시 남동구 예술로 264,37.457615,126.702216,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3125:인천지하철 1호선,subway,예술회관,인천지하철 1호선,인천광역시 남동구 예술로 172,37.449334,126.700991,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3126:인천지하철 1호선,subway,인천터미널,인천지하철 1호선,인천광역시 미추홀구 예술로 85,37.441917,126.699727,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3127:인천지하철 1호선,subway,문학경기장,인천지하철 1호선,인천광역시 연수구 예술로 2,37.434964,126.698373,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3128:인천지하철 1호선,subway,선학,인천지하철 1호선,인천광역시 연수구 경원대로 480,37.426985,126.698872,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3129:인천지하철 1호선,subway,신연수,인천지하철 1호선,인천광역시 연수구 경원대로 368,37.418032,126.693853,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3130:인천지하철 1호선,subway,원인재,인천지하철 1호선,인천광역시 연수구 경원대로 285,37.412364,126.687893,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3131:인천지하철 1호선,subway,동춘,인천지하철 1호선,인천광역시 연수구 경원대로 180,37.404676,126.680835,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3132:인천지하철 1호선,subway,동막,인천지하철 1호선,인천광역시 연수구 경원대로 80,37.398173,126.673561,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3133:인천지하철 1호선,subway,캠퍼스타운,인천지하철 1호선,인천광역시 연수구 송도국제대로 66,37.388209,126.661985,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3134:인천지하철 1호선,subway,테크노파크,인천지하철 1호선,인천광역시 연수구 송도국제대로 150,37.382311,126.656355,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3135:인천지하철 1호선,subway,지식정보단지,인천지하철 1호선,인천광역시 연수구 인천타워대로 57,37.378021,126.645412,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3136:인천지하철 1호선,subway,인천대입구,인천지하철 1호선,인천광역시 연수구 인천타워대로 155,37.386239,126.639351,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3137:인천지하철 1호선,subway,센트럴파크,인천지하철 1호선,인천광역시 연수구 인천타워대로 240,37.392833,126.635002,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3138:인천지하철 1호선,subway,국제업무지구,인천지하철 1호선,인천광역시 연수구 인천타워대로 334,37.400421,126.630105,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2801:3139:인천지하철 1호선,subway,송도달빛축제공원,인천지하철 1호선,인천광역시 연수구 송도동 340,37.40687495,126.6260537,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3201:인천지하철 2호선,subway,검단오류,인천지하철 2호선,인천광역시 서구 검단로 187 (오류동),37.5950162,126.62801,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3202:인천지하철 2호선,subway,왕길,인천지하철 2호선,인천광역시 서구 검단로 323 (왕길동),37.5950191,126.642284,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3203:인천지하철 2호선,subway,검단사거리,인천지하철 2호선,인천광역시 서구 검단로 473 (왕길동),37.601693,126.656545,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3204:인천지하철 2호선,subway,마전,인천지하철 2호선,인천광역시 서구 완정로 68 (마전동),37.597756,126.667195,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3205:인천지하철 2호선,subway,완정,인천지하철 2호선,인천광역시 서구 원당대로 650 (당하동),37.592867,126.672961,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3206:인천지하철 2호선,subway,독정,인천지하철 2호선,인천광역시 서구 서곶로 760 (백석동),37.584927,126.675981,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3207:인천지하철 2호선,subway,검암,인천지하철 2호선,인천광역시 서구 검바위로 4 (검암동),37.568611,126.675682,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3208:인천지하철 2호선,subway,검바위,인천지하철 2호선,인천광역시 서구 서곶로 492 (검암동),37.561091,126.677529,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3209:인천지하철 2호선,subway,아시아드경기장,인천지하철 2호선,인천광역시 서구 서곶로 382 (연희동),37.551373,126.677075,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3210:인천지하철 2호선,subway,서구청,인천지하철 2호선,인천광역시 서구 서곶로 294 (심곡동),37.543839,126.676795,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3211:인천지하철 2호선,subway,가정(루원시티),인천지하철 2호선,인천광역시 서구 봉오대로 234 (가정동),37.524805,126.675387,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3212:인천지하철 2호선,subway,가정중앙시장,인천지하철 2호선,인천광역시 서구 가남로 400 (가정동),37.517511,126.676784,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3213:인천지하철 2호선,subway,석남(거북시장),인천지하철 2호선,인천광역시 서구 가석로 257 (석남동),37.507211,126.676304,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3214:인천지하철 2호선,subway,서부여성회관,인천지하철 2호선,인천광역시 서구 가석로 169 (석남동),37.500298,126.675875,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3215:인천지하철 2호선,subway,인천가좌,인천지하철 2호선,인천광역시 서구 가석로 67 (가좌동),37.489962,126.675284,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3216:인천지하철 2호선,subway,가재울,인천지하철 2호선,인천광역시 서구 열우물로 252 (가좌동),37.484152,126.683883,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3217:인천지하철 2호선,subway,주안국가산단,인천지하철 2호선,인천광역시 서구 방축로 343 (가좌동),37.473599,126.681102,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3218:인천지하철 2호선,subway,주안,인천지하철 2호선,인천광역시 미추홀구 주안로 지하 91-1 (주안동),37.465234,126.679041,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3219:인천지하철 2호선,subway,시민공원,인천지하철 2호선,인천광역시 미추홀구 경인로 371 (주안동),37.458339,126.6810091,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3220:인천지하철 2호선,subway,석바위시장,인천지하철 2호선,인천광역시 미추홀구 구월로 19 (주안동),37.457659,126.692387,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3221:인천지하철 2호선,subway,인천시청,인천지하철 2호선,인천광역시 남동구 구월로 지하 99 (간석동),37.456904,126.701523,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3222:인천지하철 2호선,subway,석천사거리,인천지하철 2호선,인천광역시 남동구 구월로 지하 181 (구월동),37.4569323,126.710383,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3223:인천지하철 2호선,subway,모래내시장,인천지하철 2호선,인천광역시 남동구 구월로 지하 255 (구월동),37.455842,126.719578,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3224:인천지하철 2호선,subway,만수,인천지하철 2호선,인천광역시 남동구 구월로 지하 367 (만수동),37.454962,126.731764,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3225:인천지하철 2호선,subway,남동구청,인천지하철 2호선,인천광역시 남동구 인주대로 지하 889 (만수동),37.448179,126.736581,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3226:인천지하철 2호선,subway,인천대공원,인천지하철 2호선,인천광역시 남동구 수인로 3677 (장수동),37.448475,126.753051,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S2802:3227:인천지하철 2호선,subway,운연,인천지하철 2호선,인천광역시 남동구 매소홀로 1229 (운연동),37.439533,126.759609,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2022-04-30
+subway:S28M1:101:자기부상철도,subway,인천국제공항역,자기부상철도,인천시 중구 공항로 271,37.447222,126.4525,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-06-01
+subway:S28M1:102:자기부상철도,subway,장기주차장역,자기부상철도,인천시 중구 공항로 271,37.44385,126.455671,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-06-01
+subway:S28M1:103:자기부상철도,subway,합동청사역,자기부상철도,인천시 중구 공항로 271,37.440519,126.458654,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-06-01
+subway:S28M1:104:자기부상철도,subway,파라다이스시티역,자기부상철도,인천시 중구 공항로 271,37.437217,126.459858,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-06-01
+subway:S28M1:105:자기부상철도,subway,워터파크역,자기부상철도,인천시 중구 공항로 271,37.429227,126.434183,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-06-01
+subway:S28M1:106:자기부상철도,subway,용유역,자기부상철도,인천시 중구 용유로 44,37.424805,126.423637,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2023-06-01
+subway:S4108:804:수도권 광역철도 8호선,subway,별내역,수도권 광역철도 8호선,경기도 남양주시 경춘북로 375(별내동),37.642517,127.1273,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-09-12
+subway:S4108:805:수도권 광역철도 8호선,subway,다산역,수도권 광역철도 8호선,경기도 남양주 다산중앙로 123번길(다산동),37.62437,127.1498,https://data.kric.go.kr/rips/M_01_01/detail.do?id=32,2024-09-12
+university:100,university,동국대학교,본교,서울특별시 중구 필동로1길 30,37.55893664,126.9987376,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:102,university,동덕여자대학교,본교,서울특별시 성북구 화랑로13길 60,37.6068148328,127.0411763018,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:108,university,루터대학교,본교,경기도 용인시 기흥구 금화로82번길 20,37.2644343801,127.1133733622,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:109,university,명지대학교,본교,경기도 용인시 처인구 명지로 116,37.2218072639,127.1901837275,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:111,university,명지대학교,제2캠퍼스,서울특별시 서대문구 거북골로 34,37.5803770224,126.9213485309,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:116,university,삼육대학교,본교,서울특별시 노원구 화랑로 815,37.6433573691,127.1088503432,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:117,university,상명대학교,본교,서울특별시 종로구 홍지문2길 20,37.6041089059,126.9551594966,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:120,university,서강대학교,본교,서울특별시 마포구 백범로 35,37.55146931,126.943025,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:121,university,서경대학교,본교,서울특별시 성북구 서경로 124,37.6154147804,127.0135657644,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:125,university,서울신학대학교,본교,경기도 부천시 소사구 호현로489번길 52,37.4783249528,126.7900035092,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:126,university,서울여자대학교,본교,서울특별시 노원구 화랑로 621,37.6287826577,127.0889915089,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:127,university,서울장신대학교,본교,경기도 광주시 경안로 145,37.409182112,127.2454525766,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:131,university,성결대학교,본교,경기도 안양시 만안구 성결대학로 53,37.3798657237,126.9288104411,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:132,university,성공회대학교,본교,서울특별시 구로구 연동로 320,37.4875235978,126.8261635351,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:133,university,성균관대학교,본교,서울특별시 종로구 성균관로 25-2,37.5872284083,126.9931151163,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:136,university,성신여자대학교,본교,서울특별시 성북구 보문로34다길 2,37.5916524767,127.0221456165,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:138,university,세종대학교,본교,서울특별시 광진구 능동로 209,37.5516081379,127.0731831883,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:139,university,수원가톨릭대학교,본교,경기도 화성시 봉담읍 왕림1길 67,37.1957874925,126.9331916639,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:140,university,수원대학교,본교,경기도 화성시 봉담읍 와우안길 17,37.2101174848,126.9794803525,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:141,university,숙명여자대학교,본교,서울특별시 용산구 청파로47길 90,37.5452862347,126.9654124669,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:143,university,숭실대학교,본교,서울특별시 동작구 상도로 369,37.4964289689,126.9551579174,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:145,university,아신대학교,본교,경기도 양평군 옥천면 경강로 1276,37.51121707,127.4289283,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:146,university,아주대학교,본교,경기도 수원시 영통구 월드컵로 206,37.2830563757,127.043660039,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:147,university,안양대학교,본교,경기도 안양시 만안구 삼덕로37번길 22,37.3917681913,126.9205262824,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:148,university,안양대학교,제2캠퍼스,인천광역시 강화군 불은면 중앙로 602-14,37.7122474172,126.4446642492,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:149,university,연세대학교,본교,서울특별시 서대문구 연세로 50,37.56380644,126.9429309,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:156,university,용인대학교,본교,경기도 용인시 처인구 용인대학로 134,37.2278788826,127.1707242866,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:162,university,을지대학교,제2캠퍼스,경기도 성남시 수정구 산성대로 553,37.4609789115,127.1651467974,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:163,university,이화여자대학교,본교,서울특별시 서대문구 이화여대길 52,37.56446452,126.9502888,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:167,university,인천가톨릭대학교,제2캠퍼스,인천광역시 연수구 송도문화로120번길 20,37.3726903044,126.6632398999,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:168,university,인천가톨릭대학교,본교,인천광역시 강화군 양도면 고려왕릉로 53-1,37.6566734152,126.4500082574,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:169,university,인하대학교,본교,인천광역시 미추홀구 인하로 100,37.4514480321,126.6515422581,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:170,university,장로회신학대학교,본교,서울특별시 광진구 광장로5길 25-1,37.5502659035,127.1031347439,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:174,university,중앙대학교,제2캠퍼스,경기도 안성시 대덕면 서동대로 4726,37.0004292004,127.2287086511,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:175,university,중앙대학교,본교,서울특별시 동작구 흑석로 84,37.5047267238,126.9538339076,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:177,university,중앙승가대학교,본교,경기도 김포시 승가로 123,37.6069350372,126.708866506,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:180,university,총신대학교,본교,서울특별시 동작구 사당로 143,37.4879290071,126.9667631083,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:181,university,추계예술대학교,본교,서울특별시 서대문구 북아현로11가길 7,37.56317672,126.9540593,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:184,university,칼빈대학교,본교,경기도 용인시 기흥구 마북로 184,37.3051459317,127.1286864256,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:186,university,평택대학교,본교,경기도 평택시 서동대로 3825,36.9946392307,127.1339684969,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:187,university,차의과학대학교,본교,경기도 포천시 해룡로 120,37.8559879769,127.1375048262,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:19,university,서울대학교,본교,서울특별시 관악구 관악로 1,37.468038058,126.9592943376,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:191,university,한국성서대학교,본교,서울특별시 노원구 동일로214길 32,37.6489617716,127.0637509635,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:192,university,한국외국어대학교,본교,서울특별시 동대문구 이문로 107,37.5982966772,127.0579424137,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:194,university,한국항공대학교,본교,경기도 고양시 덕양구 항공대학로 76,37.5990163345,126.8641725268,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:200,university,한성대학교,본교,서울특별시 성북구 삼선교로16길 116,37.5832358514,127.0103900048,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:201,university,한세대학교,본교,경기도 군포시 한세로 30,37.3441480061,126.953853734,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:202,university,한신대학교,본교,경기도 오산시 한신대길 137,37.1924358258,127.0282138619,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:203,university,한양대학교,본교,서울특별시 성동구 왕십리로 222,37.5545035492,127.0466112168,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:204,university,한양대학교(ERICA),분교,경기도 안산시 상록구 한양대학로 55,37.2980047346,126.8343938333,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:205,university,서울한영대학교,본교,서울특별시 구로구 경인로 290-42,37.4965661099,126.8512504636,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:207,university,협성대학교,본교,경기도 화성시 봉담읍 최루백로 72,37.2132508836,126.9536229703,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:212,university,홍익대학교,본교,서울특별시 마포구 와우산로 94,37.5525192524,126.9249906195,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:219,university,예원예술대학교,제2캠퍼스,경기도 양주시 은현면 예원대학로 56,37.8466722472,127.0370815119,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:233,university,화성의과학대학교,본교,경기도 화성시 남양읍 남양중앙로 400-5,37.2028654083,126.8396280588,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:247,university,한국공학대학교,본교,경기도 시흥시 산기대학로 237,37.33973274,126.7335394,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:255,university,서울교육대학교,본교,서울특별시 서초구 서초중앙로 96,37.4907404858,127.0154245376,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:256,university,경인교육대학교,본교,인천광역시 계양구 계산로 62,37.5357431901,126.7172307447,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:257,university,경인교육대학교,제2캠퍼스,경기도 안양시 만안구 삼막로 155,37.4356067015,126.9170682524,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:2660,university,인천대학교,본교,인천광역시 연수구 아카데미로 119,37.377855807,126.6325069881,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:2712,university,신한대학교,본교,경기도 동두천시 벌마들로40번길 30,37.9038616846,127.0378886139,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:2744,university,경동대학교,제4캠퍼스,경기도 양주시 경동대학로 27,37.8094686346,127.070432258,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:2800,university,신한대학교,제2캠퍼스,경기도 의정부시 호암로 95,37.7101907738,127.0463010826,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:2911,university,을지대학교,제3캠퍼스,경기도 의정부시 동일로 712,37.7525754027,127.0521853579,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:32,university,한국체육대학교,본교,서울특별시 송파구 양재대로 1239,37.5199046323,127.1320005395,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:36,university,서울과학기술대학교,본교,서울특별시 노원구 공릉로 232,37.6330789279,127.0767947429,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:37,university,한경국립대학교,본교,경기도 안성시 중앙로 327,37.0102023831,127.2637663549,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:383,university,한국예술종합학교,본교,서울특별시 성북구 화랑로32길 146-37,37.60635811,127.0539408,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:40,university,서울시립대학교,본교,서울특별시 동대문구 서울시립대로 163,37.5825775765,127.059988127,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:46,university,가톨릭대학교,본교,경기도 부천시 원미구 지봉로 43,37.4875313666,126.7986015251,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:48,university,가톨릭대학교,제2캠퍼스,서울특별시 서초구 반포대로 222,37.5023936158,127.0058606043,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:49,university,가톨릭대학교,제3캠퍼스,서울특별시 종로구 창경궁로 296-12,37.5849009775,127.0047706641,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:50,university,감리교신학대학교,본교,서울특별시 서대문구 독립문로 56,37.5679167647,126.9618923676,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:51,university,강남대학교,본교,경기도 용인시 기흥구 강남로 40,37.2741253925,127.1320999033,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:52,university,건국대학교,본교,서울특별시 광진구 능동로 120,37.5391826749,127.0747119023,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:56,university,경기대학교,본교,경기도 수원시 영통구 광교산로 154-42,37.2980136932,127.0331167151,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:58,university,경기대학교,제2캠퍼스,서울특별시 서대문구 경기대로9길 24,37.5651946924,126.9622241503,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:63,university,가천대학교,본교,경기도 성남시 수정구 성남대로 1342,37.4512348695,127.1293943262,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:66,university,경희대학교,본교,서울특별시 동대문구 경희대로 26,37.5939491408,127.0548909606,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:69,university,고려대학교,본교,서울특별시 성북구 안암로 145,37.5864922167,127.0309795766,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:74,university,광운대학교,본교,서울특별시 노원구 광운로 20,37.6193203482,127.0583380669,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:78,university,국민대학교,본교,서울특별시 성북구 정릉로 77,37.61028784,126.9985206,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:79,university,강서대학교,본교,서울특별시 강서구 까치산로24길 47,37.5486853053,126.8541565249,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:82,university,단국대학교,본교,경기도 용인시 수지구 죽전로 152,37.3211938748,127.1325359352,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:97,university,대진대학교,본교,경기도 포천시 호국로 1007,37.8738102149,127.1575541253,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:98,university,서울기독대학교,본교,서울특별시 은평구 갈현로4길 26-2,37.6007568622,126.9121924216,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
+university:99,university,덕성여자대학교,본교,서울특별시 도봉구 삼양로144길 33,37.6495090773,127.0163952301,https://www.data.go.kr/data/15138981/fileData.do,2025-11-26
