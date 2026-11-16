@@ -64,8 +64,8 @@ git push origin feature/분석내용
 ## 데이터 세트 소개(Dataset)
 - **데이터 출처**: 
 - **데이터 크기**: 
-- **주요 타겟 변수(Target)**: 환산보증금 (보증금 + 월세*100)
-- **주요 피처(Features)**: 대학교와의 거리, 지하철역과의 거리, 업무지구와의 거리, 임대면적, 연식, 연립다세대 여부, 단독다가구 여부, 오피스텔 여부
+- **주요 타겟 변수(Target)**: 전환월세 (월세 + 보증금 × 연 전환율 ÷ 12)
+- **주요 피처(Features)**: 대학교·지하철역·업무지구까지의 거리, 자치구, 임대면적, 연식, 층수, 건물유형(연립다세대 기준)
 
 ## 프로젝트 수행 절차(Workflow)
 
@@ -80,5 +80,6 @@ git push origin feature/분석내용
 
 - [clean_geocoded.csv](data/processed/clean_geocoded.csv) — 좌표가 결합된 거래 69,215행
 - [facilities.csv](data/processed/facilities.csv) — 지하철역·대학·업무지구 좌표 885행
+- [features.csv](data/processed/features.csv) — 계약월·건물유형별 공표율로 계산한 전환월세와 독립변수 69,215행
 
-두 CSV는 UTF-8(BOM)으로 저장했습니다. 거리 계산에는 두 파일의 `latitude`와 `longitude` 열을 사용합니다.
+세 CSV는 UTF-8(BOM)으로 저장했습니다. 거리 계산에는 두 파일의 `latitude`와 `longitude` 열을 사용합니다.

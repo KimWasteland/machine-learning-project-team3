@@ -23,7 +23,9 @@ python -m preprocessing geocode --plan-only
 
 ## 2.4–2.5 거리·파생 변수 실행
 
-저장소 루트에서 `python -m preprocessing.features`를 실행한다. 저장소에 포함된 `data/processed/clean_geocoded.csv`와 `data/processed/facilities.csv`를 읽고 `결과물/preprocessing/features.csv`를 생성한다. [Preprocessing_2_4_2_5.ipynb](../notebooks/preprocessing/Preprocessing_2_4_2_5.ipynb)에서도 같은 모듈을 실행하며, 거리 분포 그래프를 `거리분포.png`로 저장한다.
+저장소 루트에서 `python -m preprocessing.features`를 실행한다. 저장소에 포함된 `data/processed/clean_geocoded.csv`와 `data/processed/facilities.csv`를 읽고 `결과물/preprocessing/features.csv`를 생성한다. 생성한 모델링용 데이터는 [data/processed/features.csv](../data/processed/features.csv)에도 포함했다. [Preprocessing_2_4_2_5.ipynb](../notebooks/preprocessing/Preprocessing_2_4_2_5.ipynb)에서도 같은 모듈을 실행하며, 거리 분포 그래프를 `거리분포.png`로 저장한다.
+
+`전환월세_공표(만원)`에는 계약월과 건물용도가 일치하는 서울 전체의 한국부동산원 R-ONE 월별 공표 전환율을 적용한다. 월세에 보증금 × 연 전환율(%) ÷ 1,200을 더해 월 만원 단위로 계산한다. 2025년 9월~2026년 8월의 공표치 24개는 [전환율 CSV](../data/sources/reb_monthly_conversion_rates.csv)에 저장했다. 이 자료에서 일치하는 공표치가 없는 거래는 공표 전환월세를 결측으로 남긴다. [서울 연립·다세대](https://www.reb.or.kr/r-one/portal/stat/easyStatPage/A_2024_00157.do) · [서울 오피스텔 전체 면적](https://www.reb.or.kr/r-one/portal/stat/easyStatPage/T241163133546529.do)
 
 ## 2.1 처리 기준
 
