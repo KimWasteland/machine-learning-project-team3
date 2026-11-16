@@ -21,6 +21,10 @@ python -m preprocessing geocode --plan-only
 
 정제 전 `raw.csv`는 확인한 저장소·노션에서 파일을 확보하지 못했다. 원본을 받으면 `--input data/raw.csv`로 동일 코드를 실행한다. 기존 EDA의 99,371행 → 건축년도 결측 1,914행 제거 → 97,457행 → 240배 초과 28,242행 제거 → 69,215행이라는 숫자는 **팀의 기록**이며 이번 실행에서 다시 산출한 수치는 아니다.
 
+## 2.4–2.5 거리·파생 변수 실행
+
+저장소 루트에서 `python -m preprocessing.features`를 실행한다. 저장소에 포함된 `data/processed/clean_geocoded.csv`와 `data/processed/facilities.csv`를 읽고 `결과물/preprocessing/features.csv`를 생성한다. `Preprocessing_2_4_2_5.ipynb`에서도 같은 모듈을 실행하며, 거리 분포 그래프를 `거리분포.png`로 저장한다.
+
 ## 2.1 처리 기준
 
 | 항목 | 적용 기준 |
