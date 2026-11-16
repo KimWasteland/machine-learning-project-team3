@@ -69,9 +69,10 @@ git push origin feature/분석내용
 
 ## 프로젝트 수행 절차(Workflow)
 
-### WBS 2.1–2.3 전처리
+### WBS 2.1–2.5 전처리
 
-`Preprocessing_2_1_2_3.ipynb`에서 기존 EDA 이후의 정제·지오코딩·시설 좌표 구축을 실행하고 결과를 확인합니다.
+[Preprocessing_2_1_2_3.ipynb](notebooks/preprocessing/Preprocessing_2_1_2_3.ipynb)에서 기존 EDA 이후의 정제·지오코딩·시설 좌표 구축을 실행하고 결과를 확인합니다.
+[Preprocessing_2_4_2_5.ipynb](notebooks/preprocessing/Preprocessing_2_4_2_5.ipynb)에서 거리·파생변수를 생성합니다.
 입력 자료, 처리 기준, 실행 명령과 결과 상태는 [전처리 안내](docs/preprocessing.md)를 참고하세요.
 카카오 REST API 키는 로컬 `.env`에만 저장합니다.
 
