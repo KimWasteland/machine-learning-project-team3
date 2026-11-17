@@ -15,7 +15,7 @@ python -m preprocessing facilities
 python -m preprocessing geocode --plan-only
 ```
 
-실행 결과와 설명은 `Preprocessing_2_1_2_3.ipynb`에서 확인한다. 노트북의 지오코딩 기본값은 API 호출 없이 기존 캐시를 읽는 모드다. 같은 출력 폴더를 사용하는 CLI와 노트북은 동시에 실행하지 않는다.
+실행 결과와 설명은 [Preprocessing_2_1_2_3.ipynb](../notebooks/preprocessing/Preprocessing_2_1_2_3.ipynb)에서 확인한다. 노트북의 지오코딩 기본값은 API 호출 없이 기존 캐시를 읽는 모드다. 같은 출력 폴더를 사용하는 CLI와 노트북은 동시에 실행하지 않는다.
 
 `data/team_clean.csv`는 [팀이 공유한 final.csv](https://drive.google.com/file/d/1qdKrQC3W_3olCuGlhG1stP9H69FoKbYZ/view)를 이름만 바꿔 저장한 원본이다. 이미 건축년도 결측과 보증금 240배 조건을 적용한 **69,215행, 14열**이다. 다운로드 파일명 `final.csv`가 WBS 2.5의 파생변수 생성 완료를 뜻하지는 않는다. 이번 구현에서 같은 기준을 재검증해 이어서 사용한다.
 
@@ -23,7 +23,9 @@ python -m preprocessing geocode --plan-only
 
 ## 2.4–2.5 거리·파생 변수 실행
 
-저장소 루트에서 `python -m preprocessing.features`를 실행한다. 저장소에 포함된 `data/processed/clean_geocoded.csv`와 `data/processed/facilities.csv`를 읽고 `결과물/preprocessing/features.csv`를 생성한다. `Preprocessing_2_4_2_5.ipynb`에서도 같은 모듈을 실행하며, 거리 분포 그래프를 `거리분포.png`로 저장한다.
+저장소 루트에서 `python -m preprocessing.features`를 실행한다. 저장소에 포함된 `data/processed/clean_geocoded.csv`와 `data/processed/facilities.csv`를 읽고 `결과물/preprocessing/features.csv`를 생성한다. 생성한 모델링용 데이터는 [data/processed/features.csv](../data/processed/features.csv)에도 포함했다. [Preprocessing_2_4_2_5.ipynb](../notebooks/preprocessing/Preprocessing_2_4_2_5.ipynb)에서도 같은 모듈을 실행하며, 거리 분포 그래프를 `거리분포.png`로 저장한다.
+
+`전환월세_공표(만원)`에는 계약월과 건물용도가 일치하는 서울 전체의 한국부동산원 R-ONE 월별 공표 전환율을 적용한다. 월세에 보증금 × 연 전환율(%) ÷ 1,200을 더해 월 만원 단위로 계산한다. 2025년 9월~2026년 8월의 공표치 24개는 [전환율 CSV](../data/sources/reb_monthly_conversion_rates.csv)에 저장했다. 이 자료에서 일치하는 공표치가 없는 거래는 공표 전환월세를 결측으로 남긴다. [서울 연립·다세대](https://www.reb.or.kr/r-one/portal/stat/easyStatPage/A_2024_00157.do) · [서울 오피스텔 전체 면적](https://www.reb.or.kr/r-one/portal/stat/easyStatPage/T241163133546529.do)
 
 ## 2.1 처리 기준
 
@@ -52,7 +54,7 @@ python -m preprocessing geocode --plan-only
 4. 25건마다 원자적으로 캐시를 저장한다. 완료한 주소는 재시작 시 다시 호출하지 않는다. 실패 주소의 재시도는 `--retry-failed`로 명시한다.
 5. 401/403은 즉시 중단하고 429/5xx/일시 연결 실패는 제한된 횟수만 재시도한다. 오류 응답의 주소를 성공으로 저장하지 않는다.
 
-6. 실패 주소 중 **공식 근거로 검토한 지번 변경**만 `data/address_changes.csv`에 등록한다. 원주소 조회가 실패하면 변경 지번을 엄격한 일치 기준으로 다시 조회하며, 임의의 주변 좌표나 유사 주소를 채택하지 않는다.
+6. 실패 주소 중 **공식 근거로 검토한 지번 변경**만 `data/corrections/address_changes.csv`에 등록한다. 원주소 조회가 실패하면 변경 지번을 엄격한 일치 기준으로 다시 조회하며, 임의의 주변 좌표나 유사 주소를 채택하지 않는다.
 
 수동 검토 결과 `서울특별시 동대문구 용두동 26-14`는 [동대문구 공식 기록](https://www.ddm.go.kr/www/selectLnmSearchWebList.do?key=991&pageIndex=2&pageUnit=10&searchCnd=all)의 261817번 레코드에서 2026-02-27 `용두동 799`로 변경된 것을 확인했다. 확인한 기록은 `data/sources/yongdu_parcel_history.json`, 현재 지번의 정확 일치 응답은 `data/sources/yongdu_parcel_kakao.json`에 보존한다. 현재 필지 대표점으로 해당 거래 5건의 좌표를 보완하며 과거 필지 경계 자체를 복원한 좌표는 아니다.
 
@@ -78,7 +80,7 @@ python -m preprocessing geocode --plan-only
 
 ## 2.3 시설 좌표
 
-원자료는 아래 이름으로 저장한다. 수집일·행 수·SHA-256은 `data/source_manifest.json`에 기록한다.
+원자료는 아래 이름으로 저장한다. 수집일·행 수·SHA-256은 `data/sources/source_manifest.json`에 기록한다.
 
 | 로컬 파일 | 공식 출처 | 기준 |
 | --- | --- | --- |
@@ -90,7 +92,7 @@ python -m preprocessing geocode --plan-only
 - **업무지구:** WBS대로 강남역 2호선, 광화문역 5호선, 여의도역 5호선의 원자료 좌표를 고정해 사용한다.
 - **검증:** 좌표 범위·서울 주소와 좌표 일치 여부·시설 ID 유일성·업무지구 3곳을 검사한다. 확인되지 않은 오류 좌표를 추측으로 교체하지 않는다.
 
-공식 원자료에도 오류와 누락이 있다. 양원역은 서울 주소인데 경도가 129.091321로 기록되어 있었다. [카카오 양원역 경의중앙선](http://place.map.kakao.com/21160860)의 역 이름·노선·도로명주소 `서울 중랑구 송림길 147` 일치를 확인하고, 위도 37.6066060557557·경도 127.107946139148로 보정했다. 원응답은 `data/sources/yangwon_kakao.json`, 보정표는 `data/station_corrections.csv`에 보존한다. 원자료 값은 수정하지 않는다.
+공식 원자료에도 오류와 누락이 있다. 양원역은 서울 주소인데 경도가 129.091321로 기록되어 있었다. [카카오 양원역 경의중앙선](http://place.map.kakao.com/21160860)의 역 이름·노선·도로명주소 `서울 중랑구 송림길 147` 일치를 확인하고, 위도 37.6066060557557·경도 127.107946139148로 보정했다. 원응답은 `data/sources/yangwon_kakao.json`, 보정표는 `data/corrections/station_corrections.csv`에 보존한다. 원자료 값은 수정하지 않는다.
 
 `KCUE대학교`에는 법인명 `미확정코드`가 있어 확인 전 제외한다. `facilities_review.csv`에는 원래 좌표와 처리 상태(`corrected`/`excluded`)가 남는다. 최종 시설은 지하철 노선별 역 795건, 대학 87건, 업무지구 3건으로 총 885건이다. 다른 버전의 원자료로 바꿀 때에는 보정 대상도 다시 확인한다. 보정표를 사용하지 않으려면 `--corrections ''`로 실행한다.
 

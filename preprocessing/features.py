@@ -10,6 +10,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DATA_DIR = REPO_ROOT / "data" / "processed"
 DEFAULT_OUTPUT_DIR = REPO_ROOT / "결과물" / "preprocessing"
 FEATURES_FILENAME = "features.csv"
+REB_RATES_PATH = REPO_ROOT / "data" / "sources" / "reb_monthly_conversion_rates.csv"
 
 
 def make_features(data_dir=None, include_month=False, *, output_dir=None):
@@ -21,11 +22,19 @@ def make_features(data_dir=None, include_month=False, *, output_dir=None):
     geo = pd.read_csv(data_dir / "clean_geocoded.csv", encoding="utf-8-sig", low_memory=False)
     facilities = pd.read_csv(data_dir / "facilities.csv")
     date = pd.to_datetime(geo['계약일'].astype(str), format= "%Y%m%d")
+    reb_rates = pd.read_csv(REB_RATES_PATH).set_index(
+        ["계약월", "건물용도"], verify_integrity=True
+    )["공표전월세전환율_pct"]
+    rate_keys = pd.MultiIndex.from_arrays([date.dt.strftime("%Y-%m"), geo["건물용도"]])
+    published_rates = reb_rates.reindex(rate_keys).to_numpy()
+    geo["전환월세_공표(만원)"] = (
+        geo["임대료(만원)"] + geo["보증금(만원)"] * published_rates / 1200
+    )
     geo["연식"] = date.dt.year - geo["건축년도"]
     geo["건물_오피스텔"] = geo["건물용도"].eq("오피스텔").astype("int8")
 
     districts = pd.get_dummies(geo["자치구명"], prefix="구", dtype="int8")
-    geo = geo.join(districts.drop(columns="구_강남구", errors="ignore"))
+    geo = geo.join(districts)
 
     if include_month:
         month = pd.get_dummies(date.dt.month, prefix="월", dtype="int8")
