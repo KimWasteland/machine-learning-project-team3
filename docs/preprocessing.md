@@ -9,7 +9,7 @@
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements-preprocessing.txt
+python -m pip install -r requirements.txt
 python -m preprocessing clean --input data/team_clean.csv
 python -m preprocessing facilities
 python -m preprocessing geocode --plan-only

@@ -1,0 +1,30 @@
+{
+  "input": "data/processed/features.csv",
+  "input_sha256": "cc607da2027a439c2ae3d2cff0c6bc21a1aa95f6b0f4b82afb3b6e69c7c28c31",
+  "input_rows": 69215,
+  "seed": 42,
+  "n_splits": 5,
+  "method": "StratifiedGroupKFold: 첫 분할을 test로 고정, 나머지에서 같은 기준으로 5-fold",
+  "strata": [
+    "자치구명",
+    "건물용도"
+  ],
+  "group": "matched_address",
+  "rows": {
+    "test": 13840,
+    "fold1": 11077,
+    "fold2": 11112,
+    "fold3": 11062,
+    "fold4": 11062,
+    "fold5": 11062
+  },
+  "groups": {
+    "test": 2814,
+    "fold1": 2233,
+    "fold2": 2247,
+    "fold3": 2256,
+    "fold4": 2264,
+    "fold5": 2256
+  },
+  "overlapping_groups": 0
+}
