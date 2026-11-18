@@ -20,6 +20,7 @@ def main():
     clean = commands.add_parser("clean", help="팀 합의 기준 적용/검증")
     clean.add_argument("--input", required=True)
     clean.add_argument("--output-dir", default="결과물/preprocessing")
+    clean.add_argument("--rent-corrections", default="data/corrections/rent_corrections.csv", help="검토한 임대료 표기 오류 보정표; 빈 문자열은 미사용")
     geo = commands.add_parser("geocode", help="고유주소 지오코딩, 캐시에서 재시작")
     geo.add_argument("--input", default="결과물/preprocessing/clean.csv")
     geo.add_argument("--output-dir", default="결과물/preprocessing")
@@ -39,10 +40,13 @@ def main():
     if args.command == "clean":
         if Path(args.input).resolve() == (output / "clean.csv").resolve():
             parser.error("입력 원본을 덮어쓸 수 없습니다. 다른 출력 폴더를 선택하세요.")
-        cleaned, excluded, log, review, statistics = clean_transactions(read_csv(args.input))
+        rent_corrections = read_csv(args.rent_corrections) if args.rent_corrections else None
+        cleaned, excluded, log, review, statistics = clean_transactions(read_csv(args.input), rent_corrections)
         for frame, name in [(cleaned, "clean"), (excluded, "excluded_rows"), (log, "cleaning_log"), (review, "outlier_review"), (statistics, "iqr_statistics")]:
             save_csv(frame, output / f"{name}.csv")
         summary = {"input": str(args.input), "sha256": fingerprint(args.input), "input_rows": int(log.iloc[0]["before"]), "clean_rows": len(cleaned), "excluded_rows": len(excluded), "review_rows": len(review), "iqr_policy": "검토 표시만; 자동 삭제/대체 없음"}
+        if args.rent_corrections:
+            summary["rent_corrections"] = {"path": args.rent_corrections, "sha256": fingerprint(args.rent_corrections), "rows": len(rent_corrections)}
         save_json(summary, output / "cleaning_summary.json")
     elif args.command == "geocode":
         load_dotenv(Path(__file__).resolve().parents[1] / ".env", override=False)

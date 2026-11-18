@@ -39,8 +39,38 @@ def normalize_columns(frame):
     return data
 
 
-def clean_transactions(frame):
+RENT = "임대료(만원)"
+RENT_CORRECTION_COLUMNS = ["source_row", "original_rent", "corrected_rent", "comparison_source_rows", "review_reason", "reviewed_at"]
+
+
+def apply_rent_corrections(data, corrections):
+    """검토한 임대료 표기 오류만 source_row로 찾아 바꾼다.
+
+    현재 값이 original_rent이면 corrected_rent로 바꾸고, 이미 corrected_rent이면 그대로 둔다.
+    둘 다 아니면 원본이 바뀐 것이므로 멈춘다.
+    """
+    require_columns(corrections, RENT_CORRECTION_COLUMNS)
+    if corrections["source_row"].duplicated().any():
+        raise ValueError("임대료 보정표에 중복 source_row가 있습니다.")
+    data = data.copy()
+    data[RENT] = data[RENT].astype("float64")
+    position = pd.Series(data.index, index=data["source_row"])
+    for row in corrections.itertuples(index=False):
+        if row.source_row not in position.index:
+            raise ValueError(f"임대료 보정 대상 source_row {row.source_row}가 입력에 없습니다.")
+        at = position[row.source_row]
+        current = data.at[at, RENT]
+        if np.isclose(current, row.original_rent):
+            data.at[at, RENT] = float(row.corrected_rent)
+        elif not np.isclose(current, row.corrected_rent):
+            raise ValueError(f"source_row {row.source_row}의 임대료 {current}가 보정표의 원값 {row.original_rent}와 다릅니다.")
+    return data
+
+
+def clean_transactions(frame, rent_corrections=None):
     data = normalize_columns(frame)
+    if rent_corrections is not None:
+        data = apply_rent_corrections(data, rent_corrections)
     stages, rejected = [], []
 
     def keep(mask, reason):
