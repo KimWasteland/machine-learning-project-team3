@@ -57,6 +57,29 @@ class CleaningTests(unittest.TestCase):
         self.assertTrue(review["동일14개변수중복_검토"].all())
 
 
+    def test_rent_corrections_apply_once_and_reject_changed_source(self):
+        data = pd.concat([transactions()] * 2, ignore_index=True)
+        data["임대료(만원)"] = [698, 77]
+        corrections = pd.DataFrame([{"source_row": 2, "original_rent": 698, "corrected_rent": 69.8,
+                                     "comparison_source_rows": "3", "review_reason": "소수점 누락", "reviewed_at": "2026-11-18"}])
+        clean, *_ = clean_transactions(data, corrections)
+        self.assertEqual(clean["임대료(만원)"].tolist(), [69.8, 77.0])
+        again, *_ = clean_transactions(clean, corrections)
+        pd.testing.assert_frame_equal(clean, again)
+        data.loc[0, "임대료(만원)"] = 700
+        with self.assertRaisesRegex(ValueError, "원값"):
+            clean_transactions(data, corrections)
+        with self.assertRaisesRegex(ValueError, "입력에 없습니다"):
+            clean_transactions(data.iloc[1:].assign(source_row=3), corrections)
+
+    def test_repository_rent_corrections_match_processed_data(self):
+        root = Path(__file__).resolve().parents[1]
+        corrections = read_csv(root / "data/corrections/rent_corrections.csv")
+        geocoded = read_csv(root / "data/processed/clean_geocoded.csv").set_index("source_row")
+        rents = geocoded.loc[corrections["source_row"], "임대료(만원)"].astype(float).to_numpy()
+        self.assertEqual(rents.tolist(), corrections["corrected_rent"].astype(float).tolist())
+
+
 class GeocodingTests(unittest.TestCase):
     def test_address_format_and_invalid_parcels(self):
         data = transactions()
