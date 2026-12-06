@@ -86,7 +86,7 @@ def clean_transactions(frame, rent_corrections=None):
     keep(data["전월세구분"].eq("월세"), "월세만 선택")
     keep(data["임대면적"].between(13.22, 33.06), "면적 13.22~33.06㎡")
     keep(data["계약일"].between("2025-09-01", "2026-08-31"), "계약일 2025-09~2026-08")
-    keep(data["건물용도"].isin(["연립다세대", "오피스텔"]), "연립다세대·오피스텔")
+    keep(data["건물용도"].isin(["연립다세대", "오피스텔"]), "연립다세대, 오피스텔")
     keep(data[COLUMNS].notna().all(axis=1), "필수 변수 결측 제외(건축년도 포함)")
     valid = (
         data["보증금(만원)"].ge(0) & data["임대료(만원)"].gt(0)
@@ -96,7 +96,7 @@ def clean_transactions(frame, rent_corrections=None):
         & data["자치구코드"].between(11000, 11999)
         & data["법정동코드"].between(10000, 99999)
     )
-    keep(valid, "논리 오류 제외(음수 금액·월세 0·지번·건축년도 등)")
+    keep(valid, "논리 오류 제외(음수 금액, 월세 0, 지번, 건축년도 등)")
     # Notion 2.1에서 팀이 정한 기준. 동일 단위(만원)로 비교하며 경계값은 포함.
     keep(data["보증금(만원)"].le(240 * data["임대료(만원)"]), "보증금 ≤ 월세 × 240")
     for col in INTEGER:
