@@ -1,4 +1,4 @@
-# WBS 3.1 분할·검증 설계
+# WBS 3.1 분할 및 검증 설계
 
 `data/processed/features.csv`(69,215행)를 최종 평가용 test 20%와 교차검증용 5개 fold(각 약 16%)로 나눈다. 코드는 [modeling/split.py](../modeling/split.py), 결과는 `data/dataset/`에 있다.
 
@@ -44,7 +44,7 @@ folds = cv_folds(train, index)   # GridSearchCV(..., cv=folds), cross_val_score(
 | `train/fold1.csv` ~ `train/fold5.csv` | **학습용.** 교차검증 조각. 서로 겹치지 않으며 다섯 개를 합치면 train 80% |
 | `test/test.csv` | **최종 평가용** 20% (13,840행) |
 | `split_index.csv` | `source_row, split(train/test), fold(1~5, test는 빈칸)`. 분할의 기준표 |
-| `split_summary.json` | 입력 경로·SHA-256·행 수, 시드, 조각별 행·건물 수, 겹친 그룹 수 |
+| `split_summary.json` | 입력 경로, SHA-256, 행 수, 시드, 조각별 행 수와 건물 수, 겹친 그룹 수 |
 
 `train/fold*.csv`와 `test/test.csv`는 features.csv와 열 구성이 같고 `source_row` 순으로 정렬되어 있다. 6개 파일을 합치면 원본 69,215행과 같다(부동소수점 마지막 자리 표기 차이만 있다).
 
